@@ -1,0 +1,45 @@
+{
+ "id": "leida-es-RV1909-2026-1JN-v1",
+ "files": {
+  "1JN.1.json": {
+   "sha256": "3d2369fa57c5d243016983e2989de0345cade3466bf56fb68ea723139084d2bc",
+   "size": 4847
+  },
+  "1JN.1.caf": {
+   "sha256": "f084c075b54e2f0e6cc3ec090cb8934a7b2aceaac1a5378efd1203eb7ee5b995",
+   "size": 299680
+  },
+  "1JN.2.json": {
+   "sha256": "1c9c775c439d38b2d1578a19d3852289b9de86fcd2091739d6d16784addc4aff",
+   "size": 15107
+  },
+  "1JN.2.caf": {
+   "sha256": "a6cd28fe9fefd1e57fef991d426de5f82ad9156869614af66f32167eea6a6c5f",
+   "size": 904983
+  },
+  "1JN.3.json": {
+   "sha256": "4e91dabdcf8216e2f2f439436e96fec33ad90065212aca3ad32599b8956e8e01",
+   "size": 11316
+  },
+  "1JN.3.caf": {
+   "sha256": "f7e793166041ac2170dd594185319ec89016401ec5c27fa95e2d98fa6d306bab",
+   "size": 668239
+  },
+  "1JN.4.json": {
+   "sha256": "9efdc762b16f2cb1ac58c046a1d19fd7a5cba79228a898ec29a86b93b6b2c7a7",
+   "size": 10626
+  },
+  "1JN.4.caf": {
+   "sha256": "6d7bb2b10ad92a4aba0d96fc0443741dadbd67f76c1b0026a6a67aabf35ebccc",
+   "size": 635616
+  },
+  "1JN.5.json": {
+   "sha256": "a766f8bd2d9f47b280b76787b8206215dfa7d89fd5124213c74c544f12d9b4ca",
+   "size": 10824
+  },
+  "1JN.5.caf": {
+   "sha256": "1c22d85f1115cb2d869b56f4c84c1b9c24d2d74e6fc475193fe2a3f3aafadebb",
+   "size": 621386
+  }
+ }
+}

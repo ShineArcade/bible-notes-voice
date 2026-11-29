@@ -1,0 +1,45 @@
+{
+ "id": "leida-es-RV1909-2026-JAS-v1",
+ "files": {
+  "JAS.1.json": {
+   "sha256": "fa8b47a6d4adccf2827bff39d334ed58642dcfa28300f763fa4f73175c98f646",
+   "size": 12009
+  },
+  "JAS.1.caf": {
+   "sha256": "377c8faf27d534ef29759889b6053d37d9124cab3f24b39664c480cdb5281b80",
+   "size": 734755
+  },
+  "JAS.2.json": {
+   "sha256": "e517565273ac8a4a58014b0bcbec012f13432d11d7810c2a046a86437308d8e3",
+   "size": 11499
+  },
+  "JAS.2.caf": {
+   "sha256": "5649cde34587d22e1fcd758a25e936b700985483550a72f34e26a45b0748090d",
+   "size": 721107
+  },
+  "JAS.3.json": {
+   "sha256": "50fb01eeed57d675d38a431bed8fe1c3df6cef4466df0f4fc5c40d43a6aa171d",
+   "size": 8442
+  },
+  "JAS.3.caf": {
+   "sha256": "eb70bb3948f357c5b02a98e8ee5fff86ad105a28861f09c2264353f0adef9116",
+   "size": 529393
+  },
+  "JAS.4.json": {
+   "sha256": "c1fcf0dd2000c1f95814e8aea084a5ba8d7507366131294b870d6be7a0606f34",
+   "size": 7593
+  },
+  "JAS.4.caf": {
+   "sha256": "0c47e43f6c3cbdd60ef1219cc4f4596c0300e2c9775dae65528de3fbddd94124",
+   "size": 481341
+  },
+  "JAS.5.json": {
+   "sha256": "3e04da76c3492884760fe4333c5546f9b1834967fea6202cd03691481a927fa7",
+   "size": 10112
+  },
+  "JAS.5.caf": {
+   "sha256": "f33a040c98ccdc881403f55cbfb787cac167f69895961d1be081bc83f988e408",
+   "size": 637329
+  }
+ }
+}

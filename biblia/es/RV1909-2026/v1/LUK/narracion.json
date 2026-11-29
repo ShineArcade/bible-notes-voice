@@ -26,12 +26,12 @@
    "size": 1239858
   },
   "LUK.4.json": {
-   "sha256": "61158b8a5a69061a290df92f31b20e054186f972acc5a68ccd23e9dafe02aafe",
+   "sha256": "d9b63c79b1c547313e5b33f0c503e844ddd0008b3c85dc9decc07e5a1983be17",
    "size": 20380
   },
   "LUK.4.caf": {
-   "sha256": "6d338579b9bb20efea58b10c16778d22ac2fef4d20ba6125fb8f43ab79cd0821",
-   "size": 1350506
+   "sha256": "4c900d3ccaecc908620c28d0d0fab5d22a58aaec40ebc9fe45b25691b43f8f58",
+   "size": 1349234
   },
   "LUK.5.json": {
    "sha256": "9be1b9c931798edfb28e2d733490b2d0bd523ed88f63b68ff957218d4025cd30",
@@ -58,12 +58,12 @@
    "size": 1607784
   },
   "LUK.8.json": {
-   "sha256": "35279c5f0bb37bb501706a8b11e934cbb79c473fddce9b17250d7473d4f96240",
+   "sha256": "986619c87f8493ba158a9f7b4c35e4e2578014556ef76353946343b6daa0e4e4",
    "size": 28967
   },
   "LUK.8.caf": {
-   "sha256": "413b5b0f0149eaaeaf296fc2b01653d0f9a821aa164908367ccdff1ad00224ed",
-   "size": 1984911
+   "sha256": "b2a6dbdfb0731edbd5886bef473d48fc2507da47b4a84174abdb29ca2983c13b",
+   "size": 1983558
   },
   "LUK.9.json": {
    "sha256": "489d737ba1425b2cdb92c83f779ed05e4946937fae66ed4e6d7aaf05f6f1da14",

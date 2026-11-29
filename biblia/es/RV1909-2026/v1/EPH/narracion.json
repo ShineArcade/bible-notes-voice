@@ -1,0 +1,53 @@
+{
+ "id": "leida-es-RV1909-2026-EPH-v1",
+ "files": {
+  "EPH.1.json": {
+   "sha256": "dac8bca15307397d072dc6ad8ece122ad8de347bb03b2dca59307f5176d3ffd0",
+   "size": 10741
+  },
+  "EPH.1.caf": {
+   "sha256": "7d947c406b3ad123e1165cd1339f4e827d2d2fd03e85a3d0c6da69aa390d5f99",
+   "size": 692916
+  },
+  "EPH.2.json": {
+   "sha256": "4ab6fa92b758de4e7833278a7548f79fb3ac3e7f609613793ea4732ef3e30f5e",
+   "size": 10034
+  },
+  "EPH.2.caf": {
+   "sha256": "16532fc3fc97a6ed5e5690aba022520c30ecd85bf895bc6c20644ab6535b11a8",
+   "size": 629653
+  },
+  "EPH.3.json": {
+   "sha256": "c9dc6a41b0aef7af59503d94d130e553d1f20b742d0a61d6b274b574be21c8cd",
+   "size": 9370
+  },
+  "EPH.3.caf": {
+   "sha256": "5f1ad42deb0806ff266689bb998318afcbb8bc72c545c2377e7174563aa09a76",
+   "size": 548438
+  },
+  "EPH.4.json": {
+   "sha256": "d7d86cdc9ed040ebe0f3627ad44c37666bfe5524d7b0081e8934ac8854c6a6ce",
+   "size": 13626
+  },
+  "EPH.4.caf": {
+   "sha256": "d82ce2d4bfd38b5f799dfe57b486debe495ffa6b2960f666289713662ede1d85",
+   "size": 839300
+  },
+  "EPH.5.json": {
+   "sha256": "f80ec564aba5f73302bff60f07b411e62a42582937a1b0e488618e4d9009ca86",
+   "size": 12968
+  },
+  "EPH.5.caf": {
+   "sha256": "178b0d6bef5b5a3a1c12c86da11c7eb9af8751b5c5e9792668f275b32eb34f13",
+   "size": 788495
+  },
+  "EPH.6.json": {
+   "sha256": "a640a5da577997490a6ff5b1c80833c586cc8689aecd93cc6caf114c19ae5d5c",
+   "size": 10456
+  },
+  "EPH.6.caf": {
+   "sha256": "401f3af2047f38252c1c3fbd0a3ff92fd2d615f7351ecbb2719c9abe7e045841",
+   "size": 657906
+  }
+ }
+}

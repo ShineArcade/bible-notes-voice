@@ -1,0 +1,45 @@
+{
+ "id": "leida-en-KJV-2026-JAS-v1",
+ "files": {
+  "JAS.1.json": {
+   "sha256": "6c0efa86f94303fba39c7dc1a71cb099c631d9887f34d08d557703d52994e353",
+   "size": 12076
+  },
+  "JAS.1.caf": {
+   "sha256": "1e70f7111b2be961b0f2f7b8429182fa072cc6b905d1a4db34abac93185c6cf6",
+   "size": 655563
+  },
+  "JAS.2.json": {
+   "sha256": "8e19cba7eb26b5ece0d37167c9662f649924e8bc9c73e7dcb03c156248255636",
+   "size": 11588
+  },
+  "JAS.2.caf": {
+   "sha256": "7a7c472c9e8ee6d9ea8c7efd44e74d781f2bc1d8a82e6ef3730da328b1711406",
+   "size": 634091
+  },
+  "JAS.3.json": {
+   "sha256": "39c8cb58513763d67f9663533aa5fbc65b7ddc20278f912577049e4f68bb0a93",
+   "size": 8286
+  },
+  "JAS.3.caf": {
+   "sha256": "1ec20a39fdb9b253696d5d311f3e25e7228b5bf5b4be8d5363a61367e385cc30",
+   "size": 458155
+  },
+  "JAS.4.json": {
+   "sha256": "c0dd6ae4111ab2b946328154e05687478d50f6d92a9c8eb75044d65ec9d9df09",
+   "size": 7980
+  },
+  "JAS.4.caf": {
+   "sha256": "ead2e75f43e3db76bca420b417af62790f6198ab7d72eb6744c2d271aecefc49",
+   "size": 425005
+  },
+  "JAS.5.json": {
+   "sha256": "98ed578f77623ac91d17179bea4942b6ff1775cbaab1fb6fda3ccc6a93cce887",
+   "size": 10537
+  },
+  "JAS.5.caf": {
+   "sha256": "94bad520be7a330af7acb42fa036e925b7be86678122cd808cb71263a6d85931",
+   "size": 567378
+  }
+ }
+}

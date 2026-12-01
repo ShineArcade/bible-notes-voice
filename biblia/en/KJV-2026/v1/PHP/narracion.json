@@ -1,0 +1,37 @@
+{
+ "id": "leida-en-KJV-2026-PHP-v1",
+ "files": {
+  "PHP.1.json": {
+   "sha256": "66a589828bcf403da4dd69c09a3dc74908939b69836823f96533069ea1ac114b",
+   "size": 13926
+  },
+  "PHP.1.caf": {
+   "sha256": "578914230d71696b1355929ecf2f9cd97b0efe972fb425bb35e3e49919703749",
+   "size": 731931
+  },
+  "PHP.2.json": {
+   "sha256": "948766f2f8ed00dcad708b589bfe40afc0d7eb804129ac0eefb6374f18eec2c1",
+   "size": 13316
+  },
+  "PHP.2.caf": {
+   "sha256": "f09e5f770c5464f4966c03fd4fe8e53b72d8f0b8a6d6ec78b24248060d019aba",
+   "size": 717882
+  },
+  "PHP.3.json": {
+   "sha256": "f6a636b34fb8268e81762c53dda90892dc642848481fdb6a008cd205ca0835d4",
+   "size": 10632
+  },
+  "PHP.3.caf": {
+   "sha256": "322d9600a6b842f510bec138072a03c665f34b8c02765963f814a5d107c232e7",
+   "size": 599211
+  },
+  "PHP.4.json": {
+   "sha256": "6b1f8f494d78a79c185b21aa6716e4fc320889c634f00c484aa61ff11d3d77b7",
+   "size": 10703
+  },
+  "PHP.4.caf": {
+   "sha256": "fd8c7e5ffa49df3b14cc417dff6d8db5516479d9d3717a8546586ef2f7ba7304",
+   "size": 598653
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "id": "leida-es-RV1909-2026-SNG-v1",
+ "files": {
+  "SNG.1.json": {
+   "sha256": "cf46609fa20f63c2d8fb715f579cf8e4206e9f58864530a9dfd98d4ac96ecdb7",
+   "size": 6919
+  },
+  "SNG.1.caf": {
+   "sha256": "ca1a0d41915953e1c5d5f08fa842484a68ea00a0e76d79899568fa7d5f154b6d",
+   "size": 464619
+  },
+  "SNG.2.json": {
+   "sha256": "2dcf8e1b00ce288aa7b86af0e03645ff9fce8c499f56e416e2d1085da8950fa5",
+   "size": 7344
+  },
+  "SNG.2.caf": {
+   "sha256": "944324ec27bacea6b7c24b9c712a3ec2c42f3524e2832164dcb6312cbc732f43",
+   "size": 477450
+  },
+  "SNG.3.json": {
+   "sha256": "d6814f188aaccf7d41660c1a8e981aa6b21d25336340d69fc59b170eccb8e0a8",
+   "size": 5433
+  },
+  "SNG.3.caf": {
+   "sha256": "721b616847c43f608987c4f09cf3adb54e8b53cb265cb6b4e1ed6b54f2ce1189",
+   "size": 379270
+  },
+  "SNG.4.json": {
+   "sha256": "ff2117ed4f1a301e1ae9886ad614a4733b9129be676c26f7ede5e41aa7a2a722",
+   "size": 7531
+  },
+  "SNG.4.caf": {
+   "sha256": "aa2c43bd3e2a33df921724d6bb7ea5fb50a73f20b7d35d6966f27ced40cc75e0",
+   "size": 506657
+  },
+  "SNG.5.json": {
+   "sha256": "0f35061400cb37c4c98a2da8b40429fc0ac0e9ea560d3ea2cf61f366cdb5d72d",
+   "size": 7888
+  },
+  "SNG.5.caf": {
+   "sha256": "8e56ba03d8bab437b27dc0da84bb5ada696bc6e5ae59c21e536318199e26dd1c",
+   "size": 543781
+  },
+  "SNG.6.json": {
+   "sha256": "02b36d781f76b3afc02faf627997e638b2c9ead95e15101a4830f088314b2fd5",
+   "size": 5748
+  },
+  "SNG.6.caf": {
+   "sha256": "f35cdc916cd7b357703af485a57fc21fcceec778db9682ccd3000fb7de6daf1f",
+   "size": 396273
+  },
+  "SNG.7.json": {
+   "sha256": "92d52102a1c33649353e316879cf614403c2a8bf016a060b370cff817624f5e3",
+   "size": 5640
+  },
+  "SNG.7.caf": {
+   "sha256": "0f5249c2e8d0a6d5772d4cfc9c965baa66db7cccda2c43fe3db5f109191ee158",
+   "size": 363483
+  },
+  "SNG.8.json": {
+   "sha256": "b0da929a1074dec19904b3c53f3dec7962c79a7299bb3bb3d11e35d1d0ea99e3",
+   "size": 6888
+  },
+  "SNG.8.caf": {
+   "sha256": "1a2a7a71c431f8cc5b4fd932b3bf6338124a7e0acca2ee8a7509f8545ed1c054",
+   "size": 464107
+  }
+ }
+}

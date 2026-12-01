@@ -1,0 +1,13 @@
+{
+ "id": "leida-es-RV1909-2026-2JN-v1",
+ "files": {
+  "2JN.1.json": {
+   "sha256": "b64116de0f00f101b0d35d33b31bc606e27cdeb841a7daac30328c72917f0291",
+   "size": 6287
+  },
+  "2JN.1.caf": {
+   "sha256": "869ec64fdcc648676078aae6fd5a4b3ef9f0f34ef8c45898d3e11c9e704be503",
+   "size": 397421
+  }
+ }
+}

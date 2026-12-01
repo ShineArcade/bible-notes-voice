@@ -1,0 +1,341 @@
+{
+ "id": "leida-en-KJV-2026-JOB-v1",
+ "files": {
+  "JOB.1.json": {
+   "sha256": "ef35bcd57b35d08dbe75eae88e056db51271ec527937a02c4acd268e03475ed6",
+   "size": 13789
+  },
+  "JOB.1.caf": {
+   "sha256": "0fdbb6963106226fa617e9ee1bcc3252b7d745c67aa364fef989d7337f46f5e6",
+   "size": 801018
+  },
+  "JOB.2.json": {
+   "sha256": "9f4a56e0345a04bb13a2b73b2bfb7a8c5c419307d5d22a75131da111262099c7",
+   "size": 8149
+  },
+  "JOB.2.caf": {
+   "sha256": "46519494a2269bcd4c55e1051b3a931aaed2f70c31fc7261802ba92d22a9fae2",
+   "size": 477282
+  },
+  "JOB.3.json": {
+   "sha256": "b59ec26a2bbc07b9553165d2916ae730832083cd7ae4243f8d23a11f4739bea0",
+   "size": 9716
+  },
+  "JOB.3.caf": {
+   "sha256": "0a09221da0dbdc83dd455f708cb7a09db5c45a41c4217824358367d168507ae9",
+   "size": 493390
+  },
+  "JOB.4.json": {
+   "sha256": "72a97b54b255a373ed29fe6e2a890a195e535ec84c3ff3a2a890f9f692a01213",
+   "size": 7633
+  },
+  "JOB.4.caf": {
+   "sha256": "7dc8aad77661327695b0916f9d24c53d0d365469db5f2924d672526851d42a37",
+   "size": 407499
+  },
+  "JOB.5.json": {
+   "sha256": "ee6a07298f7a16337c65fe95a2aceeec9f501a8b8e5b3b2490ec0bd72a0e9e56",
+   "size": 10072
+  },
+  "JOB.5.caf": {
+   "sha256": "80f6bc195c07249f03fdc7d2f13ee84ad8955f2c50b6aae49abd8448295647e2",
+   "size": 495133
+  },
+  "JOB.6.json": {
+   "sha256": "900e12d47eaa1a811bb7c88bc8870d3b54ce9d6e6dd65aa4e3974ed31ef8a6bd",
+   "size": 10952
+  },
+  "JOB.6.caf": {
+   "sha256": "4c17005f46e86801b6d00c4c2295feae360777e67f3c92face13feb915fdf6c5",
+   "size": 545350
+  },
+  "JOB.7.json": {
+   "sha256": "b3c6149f24744c7f5d01d81de67752607f7d189c1e1a5444837a31828c791400",
+   "size": 8552
+  },
+  "JOB.7.caf": {
+   "sha256": "42dc71309f8e94bea506777c13709b08aea52625d20129228a3cc066d1e74d9e",
+   "size": 436477
+  },
+  "JOB.8.json": {
+   "sha256": "0f89144e46d73ce5e93db835ad7bf1d97d58a7ff5ef6c3ca542dd4f507bbe5a7",
+   "size": 7716
+  },
+  "JOB.8.caf": {
+   "sha256": "32d42391b783f372f5a3ab8c434535eda0db1ae5299049d21ee03a20bb776ef5",
+   "size": 393648
+  },
+  "JOB.9.json": {
+   "sha256": "ce7d1275e2c0d3e9f0a1d3166628d855291b5be42f993059403dccbc8196c8f8",
+   "size": 12427
+  },
+  "JOB.9.caf": {
+   "sha256": "9e3154fb7c42455d3e56b4a4a2bdd667d8644097197381e987507c6d974ab93b",
+   "size": 630784
+  },
+  "JOB.10.json": {
+   "sha256": "6d633421a8955c3ac5937489b69f95669674cee81847275ded4b3e2ca50da9f0",
+   "size": 8845
+  },
+  "JOB.10.caf": {
+   "sha256": "a33cfa984795484adc3eee06a1609dc7a65632370f9fc13819069d888290782d",
+   "size": 440482
+  },
+  "JOB.11.json": {
+   "sha256": "6ea35bf953ec28edcccf597658069c4f33067742f119930a8631a9dae0d34ca4",
+   "size": 7513
+  },
+  "JOB.11.caf": {
+   "sha256": "0897a981783be036aa61131579e81c9ba79397452da5fb0b3af1d7d0c8aea8b2",
+   "size": 386750
+  },
+  "JOB.12.json": {
+   "sha256": "61f5cc10a44267ffba0da0e3ef9e9757a5097c01c580865b9f93fffd9559dae6",
+   "size": 9049
+  },
+  "JOB.12.caf": {
+   "sha256": "8fbcd4b3ab54c8330c95811c316f010fbfa724d40501b45b74fd66141634e15f",
+   "size": 461116
+  },
+  "JOB.13.json": {
+   "sha256": "a13c0920b6bf274c9df10e63e4737925ebb955adf05590fa5820e54770544221",
+   "size": 9301
+  },
+  "JOB.13.caf": {
+   "sha256": "db7391d1fa8f476106e533fa75fffc8004bb011b32e8087b7b7252eb9f63f5d2",
+   "size": 460317
+  },
+  "JOB.14.json": {
+   "sha256": "cf67bc539fa9d80919293b51ec8168b9b4dc1aa209131db803f953d2de0ce81b",
+   "size": 8962
+  },
+  "JOB.14.caf": {
+   "sha256": "488247be3ddde086118889ce2070867bac7a8c122070f8d4aaf7260e5617d8b0",
+   "size": 454134
+  },
+  "JOB.15.json": {
+   "sha256": "54bff9403f07d780437b257813577a0354e357799349d74645d3dcd83163d28f",
+   "size": 12735
+  },
+  "JOB.15.caf": {
+   "sha256": "43defba8955784c46d3643d1b8b9b28064b106bfcedbce2bf279d2aca9baebb6",
+   "size": 660845
+  },
+  "JOB.16.json": {
+   "sha256": "ce900b6b7c92973b0262ad739fc5a766dfcbf92fe003ebccb90fb7e2ff66c317",
+   "size": 8351
+  },
+  "JOB.16.caf": {
+   "sha256": "ce9cd1840fc89b1768244a9e31113c822442c35dcdf964901faa9096dde6d766",
+   "size": 438051
+  },
+  "JOB.17.json": {
+   "sha256": "20ab46a9c9a5ec9db0bdf51cf81e6bbaa51dc8aafed24a0d6c8762fe787fc070",
+   "size": 5829
+  },
+  "JOB.17.caf": {
+   "sha256": "a3245ebf43421e7cf1840235fa03cb5ba717f5ecc390e04ac660960cc80f9ffa",
+   "size": 293464
+  },
+  "JOB.18.json": {
+   "sha256": "fdeed5142ae664db28c059211c976b59e18c09b42abfb8bd85a30b4201ffa399",
+   "size": 7668
+  },
+  "JOB.18.caf": {
+   "sha256": "1bca4921354781edde055ab9856a915b47291237d50ca887cd4149aff988a5e1",
+   "size": 386684
+  },
+  "JOB.19.json": {
+   "sha256": "d5923b18827c2205e2759e48ae750fa87429e6670618e154ea5e8a9d762306c2",
+   "size": 10643
+  },
+  "JOB.19.caf": {
+   "sha256": "e3dcab83245ebb19206e850dadffbd54228cc6f6af98508f79ab139530c24442",
+   "size": 535506
+  },
+  "JOB.20.json": {
+   "sha256": "447530caff73abd841b81cf32d52b933bba729c51d0e818dd7c6bc0a3c72ca56",
+   "size": 11652
+  },
+  "JOB.20.caf": {
+   "sha256": "a281584ddd52a0da236ad7fcbb0375a70509bc0c6bb9af6cb7118b23262b4d00",
+   "size": 577606
+  },
+  "JOB.21.json": {
+   "sha256": "356567261f541d68123a300f5f30e4275fca071bb4852f45dbbedd044a18fd1f",
+   "size": 12043
+  },
+  "JOB.21.caf": {
+   "sha256": "647c8cb0f758df72abfe863db1c77ca7d55dbd4c7cc1e8e142ba44139b909225",
+   "size": 600604
+  },
+  "JOB.22.json": {
+   "sha256": "ccf0890ae442c91f43cdd65ba9b078a85936805d1d74f1337f8a1aff26f0c7a1",
+   "size": 10930
+  },
+  "JOB.22.caf": {
+   "sha256": "5ba1c29d004a3c9b47b51ce92ef27994afdcb7fbba57e1b0c07e7a57f4e387e0",
+   "size": 544137
+  },
+  "JOB.23.json": {
+   "sha256": "de759dd63285ee259aa535ab0f0c16e956abccdb4231f7dcd00c67f5ec20463d",
+   "size": 6221
+  },
+  "JOB.23.caf": {
+   "sha256": "a9cebda19a4ccd6b0a05ec5b199abf3bf56a41f2d078886feca620aca448cd7e",
+   "size": 320799
+  },
+  "JOB.24.json": {
+   "sha256": "9c64c5cb68acc68adeee73e752a707d330f1a8c37291d3fb754fa9190a8346bb",
+   "size": 10663
+  },
+  "JOB.24.caf": {
+   "sha256": "7e28f8b229264465cfaae60eeaa8f21bc34e7bbfff747750e22b3d9295a04e55",
+   "size": 535654
+  },
+  "JOB.25.json": {
+   "sha256": "812602bd6af7efdd2ca9b1ffa918b021aa67d212c9cfc6837be80bbb23c3dfcc",
+   "size": 2078
+  },
+  "JOB.25.caf": {
+   "sha256": "a0349a85018af4789c86fa803bdf880b937caa17d78fc95ceede19cd9e849fcf",
+   "size": 107722
+  },
+  "JOB.26.json": {
+   "sha256": "ecbd787f53ab2be8141570b33ac7ba0e7e60093e61d7803168051156382830ac",
+   "size": 4788
+  },
+  "JOB.26.caf": {
+   "sha256": "10df661bf73b95c1874a9ee0d847eb58979eecccde2eec8193ad6178c74257f3",
+   "size": 235026
+  },
+  "JOB.27.json": {
+   "sha256": "5fababac07c4c56e543ae8d54d09c789e42ed5a2c3cf7b0c0dcb0fba51da424b",
+   "size": 8349
+  },
+  "JOB.27.caf": {
+   "sha256": "24b2e68875d8fc5a2a5f7fd1512bc71e3be557fb6f525188951361e3569ed3f2",
+   "size": 429781
+  },
+  "JOB.28.json": {
+   "sha256": "19048b981627dd6bdbab3a8220ea9f9be236965f8e292d2cf01f28936e8d585b",
+   "size": 10345
+  },
+  "JOB.28.caf": {
+   "sha256": "30f0b46bcb690f95773de02582c2391cc1a0468a1642a1745aa97ad7a4d9c264",
+   "size": 528416
+  },
+  "JOB.29.json": {
+   "sha256": "4a3fc0aae40c7971c4355143bcd5849d392e20be4cf0eb846bac7e85acfbb5f1",
+   "size": 8953
+  },
+  "JOB.29.caf": {
+   "sha256": "1d0d1e9e84c7c4684e1b661e6d16052b340ddeec853cadd9b189db760e808210",
+   "size": 444709
+  },
+  "JOB.30.json": {
+   "sha256": "390ec9ee84635dfae5562b05205c142ee6761402889eae47f45cc7a2cf6bd3ed",
+   "size": 11559
+  },
+  "JOB.30.caf": {
+   "sha256": "cb8b1290500dfa229d8a3babf3edac71b0a77835ab8e20005be5f47214e4edc0",
+   "size": 585371
+  },
+  "JOB.31.json": {
+   "sha256": "21dd686d42765dd0c613960a763b7a571c79a13ae6c8586f1a88d3180f165c05",
+   "size": 15507
+  },
+  "JOB.31.caf": {
+   "sha256": "d6a8cdf240fa668984d3b7bfc3355f5b249fb0f26f6e02dea14af61bcb727207",
+   "size": 769103
+  },
+  "JOB.32.json": {
+   "sha256": "230fa5df0c80ca87e5796db0c917f05a672e6c6f8c5e2334c3f0b1cae0826b7f",
+   "size": 8439
+  },
+  "JOB.32.caf": {
+   "sha256": "df42ec2b7e14e3f19e89b9292d2beb58613aae465c7e3a3d3763ff4b13ba02b6",
+   "size": 481514
+  },
+  "JOB.33.json": {
+   "sha256": "131f5b99c9c0a5de015da186a66aea8ce6f83c3e8d56dbd149aae547a99ec0b7",
+   "size": 11853
+  },
+  "JOB.33.caf": {
+   "sha256": "520e14cdb34b41ade1318e331fe531ebf8bbe91a44f13e4e82ca878d8420d8f0",
+   "size": 608384
+  },
+  "JOB.34.json": {
+   "sha256": "a43e69c3ca65da2b975c06e075313df02e55bcc02862bc642331270fd2774d13",
+   "size": 14040
+  },
+  "JOB.34.caf": {
+   "sha256": "eeaf0ab14d4de10f8adfe599060fcb29cd04e89e184562db51981a8d4d95e2bc",
+   "size": 731954
+  },
+  "JOB.35.json": {
+   "sha256": "79a29bc743b878f7199c9fca1720a2eea9db4d210e1ee375582b6d5ddac8d6f5",
+   "size": 5819
+  },
+  "JOB.35.caf": {
+   "sha256": "17e16399598461f99f7014a961a6861732128783d281a096ea75d3c69a551cdb",
+   "size": 297845
+  },
+  "JOB.36.json": {
+   "sha256": "44d86e90e3e18ba9af7cf8b57a1fa6ed488fc383e38b365273cfa1457447041e",
+   "size": 11587
+  },
+  "JOB.36.caf": {
+   "sha256": "f29f82ba8682e175213a4a5e592afec4c3f620249d338890a82ade4ff9235e37",
+   "size": 620416
+  },
+  "JOB.37.json": {
+   "sha256": "d61c647076198e9cfbd60fb1e4eb29c70272d3b871aa109b363ee9135d44fb27",
+   "size": 8961
+  },
+  "JOB.37.caf": {
+   "sha256": "5afec07cd57e9e1136549c074a26ebcd07479ba53a3822f984bb3f1a320f9fe3",
+   "size": 458664
+  },
+  "JOB.38.json": {
+   "sha256": "e5621f11b2ae3b67dab03401f3b0ee4ccb9efd0f1fd3c7851e75029414edfbc9",
+   "size": 15178
+  },
+  "JOB.38.caf": {
+   "sha256": "26f390d53e8e188972b78058b8c5e1cfab47a095ee567be44215c24aec9ea395",
+   "size": 773541
+  },
+  "JOB.39.json": {
+   "sha256": "21fe51af3d5464270b4afb34cd5c463fba62cd177bb705284f8a543a4970bc91",
+   "size": 10995
+  },
+  "JOB.39.caf": {
+   "sha256": "24e19af8b167bff895a8f0559a140f6ea789706328b090e3d6a8d6e48c158244",
+   "size": 590284
+  },
+  "JOB.40.json": {
+   "sha256": "cbdb9041a35f189ae752d3b1252fa9b09098bcb83446736f16a20b8eb9f74734",
+   "size": 8227
+  },
+  "JOB.40.caf": {
+   "sha256": "8ee32f6135e02936d02b6bfbc6b4303e325616d39bc72946db1acaf24a7fa074",
+   "size": 458042
+  },
+  "JOB.41.json": {
+   "sha256": "452f172c7c793c8641daa285f26c6c5318130ee2679ea702e5b47e7543ea065b",
+   "size": 11686
+  },
+  "JOB.41.caf": {
+   "sha256": "f85d4d4b8ec1aba62ae3cbaf76693518d006754dc9914409cc5402fc2d1821ac",
+   "size": 647234
+  },
+  "JOB.42.json": {
+   "sha256": "b28c2eafe58181fc3346ea543635722c2499e50b90f170c667e35d6d89aaabff",
+   "size": 9464
+  },
+  "JOB.42.caf": {
+   "sha256": "3d02c22a780a22518038c0f3f960b8c0796bad2536716b1f2313518b681a3159",
+   "size": 566036
+  }
+ }
+}

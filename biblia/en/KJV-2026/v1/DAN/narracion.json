@@ -1,0 +1,101 @@
+{
+ "id": "leida-en-KJV-2026-DAN-v1",
+ "files": {
+  "DAN.1.json": {
+   "sha256": "1e3bed5b0f2d511c40e22ca03c17198c8fdcd448dc6948b81471b5ab65ed2c43",
+   "size": 12836
+  },
+  "DAN.1.caf": {
+   "sha256": "46f3ccd3f8859338f730c62f899f3a2326b5a06787ec8e21021969e72cb499e3",
+   "size": 771965
+  },
+  "DAN.2.json": {
+   "sha256": "6ef3818630bb0a69549b05108a8d5b2e70ac23f62561286b36fc4861d509cbde",
+   "size": 32578
+  },
+  "DAN.2.caf": {
+   "sha256": "1250e8f1e7c1f05eceb50e0fb81ab0e6eaf4832787e7df06b0335825dec60870",
+   "size": 1794782
+  },
+  "DAN.3.json": {
+   "sha256": "121da541477e7247501f58956fd3b1d030c74bf48368dbba033c18dc71290d10",
+   "size": 21760
+  },
+  "DAN.3.caf": {
+   "sha256": "0873334f25722a2bd2ddd2bb54d794a76aa38e08551618494fa2bcf74b88d0e3",
+   "size": 1378811
+  },
+  "DAN.4.json": {
+   "sha256": "84f05f015bab4d10998c4f8796aafb8c15dd5b519ebb39e85c199503ff370bd1",
+   "size": 27731
+  },
+  "DAN.4.caf": {
+   "sha256": "b61523d57ec0024b3633a420bcae658e3a97b3c8ff5fbb24eafcc044e40b74ec",
+   "size": 1503581
+  },
+  "DAN.5.json": {
+   "sha256": "97ea5a54d585e87bd0165a075440c9786c78c2ef3b2a986c4eca40a4f33e1b0f",
+   "size": 21716
+  },
+  "DAN.5.caf": {
+   "sha256": "143659af556892aa8738580c860c8e0bf8c8f85c3d6a7b0ac398d80f94ef4f9d",
+   "size": 1270836
+  },
+  "DAN.6.json": {
+   "sha256": "2a7374f129583ca4b83d80f914c744fe321ce761fe087a4450d726b00938bbe4",
+   "size": 19521
+  },
+  "DAN.6.caf": {
+   "sha256": "d4f135f26880edcd88599549721dc2d6a81321b44c20da9a6ea3c67d262aa1d2",
+   "size": 1158018
+  },
+  "DAN.7.json": {
+   "sha256": "61082f62a2139169f5d6388bc55922134406cca4153d635e84c6f197c957785a",
+   "size": 19811
+  },
+  "DAN.7.caf": {
+   "sha256": "e305c8aff33471a8a1baf5527cac5572b83d3ed878be8098c5a41496f0d42fb5",
+   "size": 1152994
+  },
+  "DAN.8.json": {
+   "sha256": "727539c8532fa22c465a87f34b757dfc04c3db225489851fafe644e4f1cefc36",
+   "size": 18083
+  },
+  "DAN.8.caf": {
+   "sha256": "4239fbb4472b4b77b008e6f78bb0e351819b8aaa04a7963b72003a9082cf1462",
+   "size": 1042890
+  },
+  "DAN.9.json": {
+   "sha256": "b82eeefbc899ce696fb2cd2426a704dee9e004a68e6b6d6c84815297d2a868b0",
+   "size": 20775
+  },
+  "DAN.9.caf": {
+   "sha256": "f75660b07d1ca6bab13d22b3d528ecf60d01b51a019758514b3dae0c6c9e3450",
+   "size": 1191176
+  },
+  "DAN.10.json": {
+   "sha256": "0f40addf8d14ff08836c505ad55a40b6ece5b9fad93a175cfedc77b71d224dbd",
+   "size": 13713
+  },
+  "DAN.10.caf": {
+   "sha256": "491d59fabb995a9a15098f8a56284defa59b799d270ccf0551785c507490f548",
+   "size": 797261
+  },
+  "DAN.11.json": {
+   "sha256": "c6228c1162c249a4f00c389d0bf2308840cf3f0189b1f2abc7a11ae369a6b252",
+   "size": 32820
+  },
+  "DAN.11.caf": {
+   "sha256": "221408340959a7ca514b4f46102761a7ad855f3028c21c63fca2e7ceaa7b746f",
+   "size": 1734152
+  },
+  "DAN.12.json": {
+   "sha256": "497306639a98502d64f0706b02da7ac42e4cc68164311bccebb49ac0a28692b7",
+   "size": 8535
+  },
+  "DAN.12.caf": {
+   "sha256": "df69fabeb55969e04ce5798198e91cd794e2ea2f0238dc03fd11fe19c4c3dbd3",
+   "size": 459821
+  }
+ }
+}

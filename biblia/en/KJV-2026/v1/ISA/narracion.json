@@ -1,0 +1,533 @@
+{
+ "id": "leida-en-KJV-2026-ISA-v1",
+ "files": {
+  "ISA.1.json": {
+   "sha256": "1c49eb5ad33eedf237cac5b790ab0638275247e84c0f17309d94a58fa896b21e",
+   "size": 16671
+  },
+  "ISA.1.caf": {
+   "sha256": "27153b70d3f21cc2be1dfb76eee687b06a45756260295b5ca9f348d5967c641f",
+   "size": 1005538
+  },
+  "ISA.2.json": {
+   "sha256": "eae0f0b82dfccf599da8ccbc3fc93eed7cc8e4029ff4d5bfbdec747b3798e848",
+   "size": 12197
+  },
+  "ISA.2.caf": {
+   "sha256": "da63e7641228877a8d2300a430520b5ee3ec45757ed48ce029e7b06895a13b02",
+   "size": 727699
+  },
+  "ISA.3.json": {
+   "sha256": "4945fc47bd621c4e6c084db06bb98979796fe1eb45e63b110aa2018201525b63",
+   "size": 13034
+  },
+  "ISA.3.caf": {
+   "sha256": "62acc63238d3ed98a38aaf41fe34eb8d93f6be29365590e46b3ea3305093c4b6",
+   "size": 780756
+  },
+  "ISA.4.json": {
+   "sha256": "63a79464571fb1e447a1c52478be327108485e65f68d50dff5d7bb880b6d9b10",
+   "size": 4352
+  },
+  "ISA.4.caf": {
+   "sha256": "f976ce787aa8b2ac9e48c4bc27930eceb27bc62e61fc88c680828a268bb79d51",
+   "size": 263775
+  },
+  "ISA.5.json": {
+   "sha256": "444e1beb1c73698048a002d7b71ed6b09bed4444d972d32e5b02684ea81b10a6",
+   "size": 18692
+  },
+  "ISA.5.caf": {
+   "sha256": "b63e922340267b69fae9e9847256847155e30882487e0293fb61614754905dc8",
+   "size": 1099119
+  },
+  "ISA.6.json": {
+   "sha256": "4a39ba26bc33d92d4a234ca76785129d3a294f2162def74c58aa906f7922b87a",
+   "size": 7662
+  },
+  "ISA.6.caf": {
+   "sha256": "6a73c9149da43ddc98b75fe612438174b455974caaf78d388217d47f37a89fbc",
+   "size": 493307
+  },
+  "ISA.7.json": {
+   "sha256": "68e0d45be6dd5b3952e45a092ac9920101e0c0f782aec258a59dfbfbf3f72813",
+   "size": 14832
+  },
+  "ISA.7.caf": {
+   "sha256": "c3e51e1cf9efa46ca55053c2d7c788557172ac97ca75cfedff055a5033bd228b",
+   "size": 839094
+  },
+  "ISA.8.json": {
+   "sha256": "b9a36b2f3e35e79f98eadfcd00302fa072aa909be27662015eb7fa4dbf57136b",
+   "size": 12125
+  },
+  "ISA.8.caf": {
+   "sha256": "55980800367e4a8d6f4eb2222a47aa2047c5a98293dc6a1f8074dac040b97356",
+   "size": 734419
+  },
+  "ISA.9.json": {
+   "sha256": "a6075e4a018818196a693de94e227434b52bcf7b9d07904a1a0d1e6935dcc418",
+   "size": 12968
+  },
+  "ISA.9.caf": {
+   "sha256": "8c684c0b6dc2c37781a26cdbf7d2eba105d049f2f35c77bc32bd24addedf1456",
+   "size": 795519
+  },
+  "ISA.10.json": {
+   "sha256": "9dc48115e575ab192c7acbb5606d508ea5f3a58d592ee9f70e67accb11276fc1",
+   "size": 20039
+  },
+  "ISA.10.caf": {
+   "sha256": "9e12073e998a0ce3f6d55158129231d1a80b66099a5c02a692dfd9197ea13d0a",
+   "size": 1175336
+  },
+  "ISA.11.json": {
+   "sha256": "73c636177bc14dcb05f6ac7ba62d8f76faf95f263c19697e20753d4d48f8f5d5",
+   "size": 10879
+  },
+  "ISA.11.caf": {
+   "sha256": "dae8c7a445e2ea531c9babd748578216ea5b5126f06a8008bd3e7beb80ac0bc1",
+   "size": 647075
+  },
+  "ISA.12.json": {
+   "sha256": "66e0e743a63c4ad0c8c5b21a6864f3d6a0d24bc1093ee6265389cdb97e7e0472",
+   "size": 2917
+  },
+  "ISA.12.caf": {
+   "sha256": "0ec6a3186fdc3897996ff342027cfd320aba73e3b971b35b82979567f58e56de",
+   "size": 164910
+  },
+  "ISA.13.json": {
+   "sha256": "cfeabaf56f065f29f452434bbb4004f3e7d7d93ea7406f81724a430ca7f42efd",
+   "size": 12489
+  },
+  "ISA.13.caf": {
+   "sha256": "8dd238ce011391b350f6771eb4405d0b7eada02ae12feffd57761b7ff8f4697a",
+   "size": 760153
+  },
+  "ISA.14.json": {
+   "sha256": "31db74d927585eaac795c3886b91e29e09b5b7083b3084412e85985e75049959",
+   "size": 18557
+  },
+  "ISA.14.caf": {
+   "sha256": "e5d20af4b3520f72b212940c1f8d09d00d8bf725ea6183743b93045b06fd1adf",
+   "size": 1057650
+  },
+  "ISA.15.json": {
+   "sha256": "29590abd95f27d7df23df8d56c8ae118706c60e71ab79f8c124ded04d1d658b5",
+   "size": 5640
+  },
+  "ISA.15.caf": {
+   "sha256": "d379ae5ad4e1d97c0ef23996bbc3cc2d99fd4989ff71fb4621357bb969466a76",
+   "size": 360388
+  },
+  "ISA.16.json": {
+   "sha256": "95087a45f256f92f2d035fe0143759de71b7aa2587ef0c8474b16354ea657b99",
+   "size": 8873
+  },
+  "ISA.16.caf": {
+   "sha256": "021e25975e928f5f653cdea61aeb346d615b595acd971676ff47c21713b92e6b",
+   "size": 554797
+  },
+  "ISA.17.json": {
+   "sha256": "95a26087c1205e1c30102aaa77b570b3f3c83fbca2eec19f195b933e4ea90998",
+   "size": 9070
+  },
+  "ISA.17.caf": {
+   "sha256": "5782cb9b8a0f2d49c57e2506400c2eec32c801ad1177abd4298ecff364795d6c",
+   "size": 536647
+  },
+  "ISA.18.json": {
+   "sha256": "ee01d3551c20aadf7179a5bfafa2fe8b7957bef280e781c662ddc078f709cf7a",
+   "size": 5317
+  },
+  "ISA.18.caf": {
+   "sha256": "f0dcf60da6525315451e2304a2392f952a5fadd72efec0ddc267b953cb3a12eb",
+   "size": 327187
+  },
+  "ISA.19.json": {
+   "sha256": "0769fd9991d57b85a0f6094927161e42985abcb39640e6cce4557307dbc1bab3",
+   "size": 15751
+  },
+  "ISA.19.caf": {
+   "sha256": "5f2a0f0e24ee62ad52ccb942eb1f5f307e95e5ecc79d14f7d6347ffa9e34793b",
+   "size": 924949
+  },
+  "ISA.20.json": {
+   "sha256": "010c00aed36dfbf837570030e8d0e79f0d9a9185b692ee70a3ade7230df9678a",
+   "size": 3642
+  },
+  "ISA.20.caf": {
+   "sha256": "a810b4eb0bb379d1a67e8a70cecdb57012f4fd9c207eab414221ceb9b5b95eab",
+   "size": 220618
+  },
+  "ISA.21.json": {
+   "sha256": "72285febc8664a033614cc7acc156810459c62dc11c91e4757fe09d51182f1d7",
+   "size": 9013
+  },
+  "ISA.21.caf": {
+   "sha256": "dfa532a62505dd2c9eabf5c4f34f96b227ed669a5ea87aa1a6fe835fea6db3ff",
+   "size": 546751
+  },
+  "ISA.22.json": {
+   "sha256": "cd191b2f80dae92d5e9f15cad0ff8d8054b9b565984b918f7c0d8211d470da00",
+   "size": 14468
+  },
+  "ISA.22.caf": {
+   "sha256": "f9ebfe01fcdda079ab4063e2d52ad640c7e52cb37f79e551967cb02bfc5eb88f",
+   "size": 820512
+  },
+  "ISA.23.json": {
+   "sha256": "16c5f4b3fcc2e4888e672d164c3d9a67097682833f61ac435872aa6305f976d0",
+   "size": 10205
+  },
+  "ISA.23.caf": {
+   "sha256": "404e909897bb1cce2d4951bf62e9038d680664f203ebd4fe452f865a46e84265",
+   "size": 634064
+  },
+  "ISA.24.json": {
+   "sha256": "d41701f7ab9e6bf82f14afbc6bbf77ca5a610edc7121bc8b494a505df517adab",
+   "size": 12963
+  },
+  "ISA.24.caf": {
+   "sha256": "9f7408c87dd347537e542085e67600f7e8d44a1c1c1c06e0d1d1ce3d7ed70967",
+   "size": 810948
+  },
+  "ISA.25.json": {
+   "sha256": "6dea5e3cc75a956bda0fdb3b5e0a809f45f06e191052ff82a2e8cc4398654ff0",
+   "size": 7904
+  },
+  "ISA.25.caf": {
+   "sha256": "3dd55a4b7f49779ea9c999355ff1cc81b6590a330ba76a1606c8d09b2a286389",
+   "size": 465688
+  },
+  "ISA.26.json": {
+   "sha256": "3ca0feaa680b1e88037e6a6fe5e1eb4894ccfb026d1b33cde77640ad01e16b4f",
+   "size": 11767
+  },
+  "ISA.26.caf": {
+   "sha256": "1badd082417dc5cb860a4e91bf5f98c49717d9161c230680e6d62aae715ca9b3",
+   "size": 686509
+  },
+  "ISA.27.json": {
+   "sha256": "f7ae60c9b0924e1c2e5c44df2dfcfd97b77aab83e36874f9ac0667c4a65459d0",
+   "size": 8509
+  },
+  "ISA.27.caf": {
+   "sha256": "fa27bc83edeeb5dc45deecb41b66f90363685b07df934eced3d051c235ae8b75",
+   "size": 495846
+  },
+  "ISA.28.json": {
+   "sha256": "5e656dbdf9baede6e3321c51bacb05fcb90a5dbf5a6a900f665172763c29a310",
+   "size": 17685
+  },
+  "ISA.28.caf": {
+   "sha256": "31ddfaf9592d5bb1a389e47d730b84c102501ec7d2bcbc428ed01bf285205e60",
+   "size": 1065239
+  },
+  "ISA.29.json": {
+   "sha256": "079e3fe4814f9e66373a2b9fd5b5fc12c6df79bbb1289d61f989d7b8e9c4f1c8",
+   "size": 15755
+  },
+  "ISA.29.caf": {
+   "sha256": "218d490ddb402307544d9d2f9787a901bc4a382fb60c331595591f44a1d5a64f",
+   "size": 949219
+  },
+  "ISA.30.json": {
+   "sha256": "9714c114dcfce87bfa8252c3859c9b51767524d336d2fae8094c0f11764df71d",
+   "size": 22600
+  },
+  "ISA.30.caf": {
+   "sha256": "492532ad5638b697c911ec8e67209938f7fbde9abcb23125cbbcb8eeebc43725",
+   "size": 1306126
+  },
+  "ISA.31.json": {
+   "sha256": "a89f0158ebb7126baf4f66eab1df82397232c2c92c2af832c3defbd3945ff497",
+   "size": 6636
+  },
+  "ISA.31.caf": {
+   "sha256": "f77c2afa2cda5483377092e8b2336a441947ea7c3c727958403d337c73331b4f",
+   "size": 394567
+  },
+  "ISA.32.json": {
+   "sha256": "7f5a9a9c0786a8c6390b90b31090aed5b37803b4318b0f926bd62bd827a4f8c8",
+   "size": 9645
+  },
+  "ISA.32.caf": {
+   "sha256": "53644472cc821c0b1f2a0ffd7dee52cbf19ebdf573ed9f3f2dfe5339ff0a0a47",
+   "size": 610406
+  },
+  "ISA.33.json": {
+   "sha256": "ab97d1be53ac715db0d38a24e9e3e21ea9e09dc7aef3ff8c574e7dc004988c18",
+   "size": 12988
+  },
+  "ISA.33.caf": {
+   "sha256": "e7bd5233a9232dfbcae68560f2b40684943fec08a7dc7e40db5f2c8778886807",
+   "size": 808192
+  },
+  "ISA.34.json": {
+   "sha256": "3ae50205419fa01a6bf495ebe8832c699c77944a7d66fac884de79aac65d34a9",
+   "size": 11238
+  },
+  "ISA.34.caf": {
+   "sha256": "e7db3d0eeb0d8cf37c6809c78e09a57a7c8bea2a3432d09d14f83bce2510c91e",
+   "size": 680550
+  },
+  "ISA.35.json": {
+   "sha256": "d4818ec3ee0a2112ec6164262c4c97959821c1a4764fc76fa235e5c08b66a22a",
+   "size": 5913
+  },
+  "ISA.35.caf": {
+   "sha256": "8920fc3382bb5e4f4c430418033bd604d8311cec53e30f46ac19a16fc8b68842",
+   "size": 377030
+  },
+  "ISA.36.json": {
+   "sha256": "a73a20ff71f9a9f3f664ebed7c239c46a83b617daf566a11eac85093eb6beb48",
+   "size": 14570
+  },
+  "ISA.36.caf": {
+   "sha256": "9cae18ae3ecef77753267682a1dfe4434dad5e2985a5c726a12d3ee9d95b76ff",
+   "size": 839180
+  },
+  "ISA.37.json": {
+   "sha256": "274c94ba52e8d28d16a09f52b0f02c2c2d754b0b9dbe19da2e92c3809b907587",
+   "size": 24486
+  },
+  "ISA.37.caf": {
+   "sha256": "9f5780bf8e529fa633770a379e2950ecb6b0d67302a6e37b3d3b672e05aec0eb",
+   "size": 1400804
+  },
+  "ISA.38.json": {
+   "sha256": "1dfbee850f9a1ab8a8ffbfb56de5a197c2f5f9b0da29af71ce729059e42f10d9",
+   "size": 12475
+  },
+  "ISA.38.caf": {
+   "sha256": "645e8582165ee21ff7a180d09e096c77c4bd3311fbe24192b3c33877ba17b33c",
+   "size": 665386
+  },
+  "ISA.39.json": {
+   "sha256": "f7e94f48c31802ef4d2e887edbe77939fa36bafd474f31633e87dc273a9f1ad3",
+   "size": 5620
+  },
+  "ISA.39.caf": {
+   "sha256": "761bf2db97036a397a0d082cad2a053185c5f21b176c909d16b5c938bc1fa6bc",
+   "size": 355170
+  },
+  "ISA.40.json": {
+   "sha256": "6f261e31b4edf81476fa644333e7b095feef437f0c2be82380848e36af566082",
+   "size": 17359
+  },
+  "ISA.40.caf": {
+   "sha256": "49698ce26a82bb982ed7884373139668870c2ee9f79958a4135e32cca49a25e7",
+   "size": 1011220
+  },
+  "ISA.41.json": {
+   "sha256": "aad7bd8014f8ec3b98e2223ffa92a9c9431f4742af2c386dd675f65587769045",
+   "size": 17374
+  },
+  "ISA.41.caf": {
+   "sha256": "67ae3f5811643e548e394ad1499e388a86d1022077950bddf7fbc6aea68e07a0",
+   "size": 1015218
+  },
+  "ISA.42.json": {
+   "sha256": "7de9e360d02a2583b4f37c815a6e018dd020b8e7dfb77db3be0621f8282526c6",
+   "size": 14570
+  },
+  "ISA.42.caf": {
+   "sha256": "e9163ba8c6fb5ff81c3a71a1d33ca48da130eb5d2757cf87ff24d8e804fef742",
+   "size": 868989
+  },
+  "ISA.43.json": {
+   "sha256": "c83acc304fafcf4c31d1e0f819f8afb53f2654412edb5ae1afa458115a698d69",
+   "size": 15426
+  },
+  "ISA.43.caf": {
+   "sha256": "57b5133d450dd91cde9b078ce1b9ba385638e3e88deb36f9f4475fd25eeca8ce",
+   "size": 898097
+  },
+  "ISA.44.json": {
+   "sha256": "c77b9012dd07e0feb60611e9cd80eb2f9f86dc97a5c70445c1b7e2fa4f97e3db",
+   "size": 19113
+  },
+  "ISA.44.caf": {
+   "sha256": "eca3bec2c1933bbf8735aae2c2be75b2c0d5cc1bf429b5da53c7048fc77b7306",
+   "size": 1193247
+  },
+  "ISA.45.json": {
+   "sha256": "be55ccc35a13736dc3e65f1cba816cbf3b2a35fb39978148c9aab3e7b1d05be8",
+   "size": 16481
+  },
+  "ISA.45.caf": {
+   "sha256": "96f0bf6eb02c3e8a1734673e79d37925002ef6d7b98d70dd14fee591d7550a0d",
+   "size": 979490
+  },
+  "ISA.46.json": {
+   "sha256": "b4ea6f0fa118eef5087014b51198669b239bf5499702d6e67528792c2343ea30",
+   "size": 7269
+  },
+  "ISA.46.caf": {
+   "sha256": "a1ec704f8444f0244b9749fa22c3db2b55f0c98fbc8bb6467c1139ac94e09e8a",
+   "size": 434294
+  },
+  "ISA.47.json": {
+   "sha256": "999ddb98fad62317a95eeabb0cd124abc0c3ecb869b6902db7ff5ef943d5a573",
+   "size": 10029
+  },
+  "ISA.47.caf": {
+   "sha256": "e3a12cd7d8f1eebce90e70e29a82c884a8bfadf6dc9d4b503350ed2490dc4602",
+   "size": 575800
+  },
+  "ISA.48.json": {
+   "sha256": "c94c1f4a8d350117f839516c5915687fc017d66565ef98e43bf8e21774c5aa6e",
+   "size": 13262
+  },
+  "ISA.48.caf": {
+   "sha256": "04112da5164448a2baa3d5c408852c5d6f29978e7bfc5a373e78abbc8ff63406",
+   "size": 761133
+  },
+  "ISA.49.json": {
+   "sha256": "e2ef80ef1ed62f48dfafd37dfdd6d075e92cceccba27af6efc4a2b49d749cb11",
+   "size": 18398
+  },
+  "ISA.49.caf": {
+   "sha256": "b25b48a054a7f6102f614ade52ca3b429999d23d73a0dd4ac605c7d3c45b6b20",
+   "size": 1051028
+  },
+  "ISA.50.json": {
+   "sha256": "9709d646ac3c11f49f1b86ae5917b1fe996fd60c0ea0b01e3842cc826ef7fd41",
+   "size": 7569
+  },
+  "ISA.50.caf": {
+   "sha256": "c2e9bd37ca942e7fe3c13ddffec1e6041aca431cd6b9fb421ae53401eebe415c",
+   "size": 423073
+  },
+  "ISA.51.json": {
+   "sha256": "0fd743bea479b770f1017abbda492a9b9b2c355f39f2cb830ef904228fe4e8fe",
+   "size": 16360
+  },
+  "ISA.51.caf": {
+   "sha256": "a52d8b04ec89ea9772f5b70d78f4a45d6ae3f9aa82b3c0b3a2c2cb97617367fe",
+   "size": 931861
+  },
+  "ISA.52.json": {
+   "sha256": "aa3feb5841cbce256b5f7b1a234a2afe872201170230a151320a565309269b1a",
+   "size": 8716
+  },
+  "ISA.52.caf": {
+   "sha256": "e1efa334e0d845a783bfabb158bbe12c7663f11a456385f5d52563d1985784c2",
+   "size": 532882
+  },
+  "ISA.53.json": {
+   "sha256": "a335bcd89713ec4fc77dbb2a2363bc39bd468ca7b3074342bd3bc94ec7d5e247",
+   "size": 8109
+  },
+  "ISA.53.caf": {
+   "sha256": "b539276cee031624b2ca6f2f2a7756e0dd5a2d4b545bb5a8ac0dee25a1820d83",
+   "size": 494140
+  },
+  "ISA.54.json": {
+   "sha256": "c54db58c919ccf990067ba27fb278603405bdd163ebf94aa82742029789b781b",
+   "size": 10574
+  },
+  "ISA.54.caf": {
+   "sha256": "44f6480c713a94e5875527b395c259186157946ba7b5c2ae12ac606c5ce4e959",
+   "size": 627545
+  },
+  "ISA.55.json": {
+   "sha256": "cfe197ab1f412969a13e668048c427108b4324a883efb0ebfb887b7867d9793d",
+   "size": 8268
+  },
+  "ISA.55.caf": {
+   "sha256": "86b09cfa4dfe91af0ea2ff64ac732121c242a24cbb7bd5c5a5f76fd15273734c",
+   "size": 477512
+  },
+  "ISA.56.json": {
+   "sha256": "5b5eec0430cf3c0e7a55a5a25df4c1c2d8c27c0e2e7dd29f335fbb11f8a9f884",
+   "size": 7575
+  },
+  "ISA.56.caf": {
+   "sha256": "91d9d4f81c8af3d407de05de2f44c5cab13e6d710575a52308f22264756e399b",
+   "size": 446143
+  },
+  "ISA.57.json": {
+   "sha256": "e69a8816db5b603a905dd4687e52ebacf7b823d06e7c6d9182821dedbb5fea31",
+   "size": 12255
+  },
+  "ISA.57.caf": {
+   "sha256": "69b55e6a87b354c648d2116b34aa9d0ab035f55453bf95735b682bd6f7633c36",
+   "size": 712127
+  },
+  "ISA.58.json": {
+   "sha256": "033909c188964f0b37db056bc1afcee23f240eff5b661048efd2620ec346a0db",
+   "size": 10910
+  },
+  "ISA.58.caf": {
+   "sha256": "1f229ca305c039091a4ca381fdd1974ffd935a7d785ae08749eb1fe3e640a41d",
+   "size": 636868
+  },
+  "ISA.59.json": {
+   "sha256": "f3fb68b21321b04c4522ae80e3f1664d100502bce7605d37555af45426458b62",
+   "size": 12925
+  },
+  "ISA.59.caf": {
+   "sha256": "87578040fdcd0daa06803ef4ff1f7624b93604c261c291a481f82e88a6677e83",
+   "size": 824577
+  },
+  "ISA.60.json": {
+   "sha256": "5e7280a886f12f64516a09e2c43d2c7415341eb179d5ede3e8028f8e8c35c41a",
+   "size": 14279
+  },
+  "ISA.60.caf": {
+   "sha256": "3071853b331fdad4d3a76980861fc2462ceb10499ee602d9c5b27246975b0a01",
+   "size": 861748
+  },
+  "ISA.61.json": {
+   "sha256": "72345c60deb36fe6d7bb0c8ed44f1dac5ccdf24dd63534c89afa53a2fd052065",
+   "size": 8044
+  },
+  "ISA.61.caf": {
+   "sha256": "c7e4e7b1a9d172e11d6dd88fb9019cd1562f993563d0520c30bac54d13a97011",
+   "size": 508544
+  },
+  "ISA.62.json": {
+   "sha256": "584e13bbe1376db3143464aea45fe292f3dc4b547be8934c67106bc2f24229b5",
+   "size": 7609
+  },
+  "ISA.62.caf": {
+   "sha256": "14929dc81338777c16761bb89f9c235db4c1be471a540853fb1ec38cbe80afad",
+   "size": 459861
+  },
+  "ISA.63.json": {
+   "sha256": "e6224344611e9d3c2a4d5a45845a344d55fb9fcd08513acd44022b02ca8121f4",
+   "size": 11617
+  },
+  "ISA.63.caf": {
+   "sha256": "b35d7aae70cef1ddefb5fd3c3cb95e65fb6c84e98bb4a098e29a17bc23900976",
+   "size": 675496
+  },
+  "ISA.64.json": {
+   "sha256": "0a3ac795e0caf1895d68744f9baf11b56dab3d2b3215a778aadf83c87e8c2b9b",
+   "size": 6587
+  },
+  "ISA.64.caf": {
+   "sha256": "df6c56821e25a9b1bbb21670e752f6e82b87a1530fd77410a1d59888cdfd425f",
+   "size": 426077
+  },
+  "ISA.65.json": {
+   "sha256": "39f025c721db0699433506e6b514e3ed1c04a4756bafaf78cbe93170446cf370",
+   "size": 16158
+  },
+  "ISA.65.caf": {
+   "sha256": "e429108885486b6bb62486e4a9d8f36c7abe71f2e3ceeb8cd835536dc4972692",
+   "size": 946941
+  },
+  "ISA.66.json": {
+   "sha256": "215229ea7b8a0ddad4145d6d47c68d2e8f5cb992c51a3fa14fa3876c335e303b",
+   "size": 17215
+  },
+  "ISA.66.caf": {
+   "sha256": "010f4d18c62538d55dac1437aff8f44ec607e67bd022f12b0b65ceca09f806b4",
+   "size": 1027093
+  }
+ }
+}

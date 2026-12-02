@@ -1,0 +1,85 @@
+{
+ "id": "leida-es-RV1909-2026-EZR-v1",
+ "files": {
+  "EZR.1.json": {
+   "sha256": "1ccbff82dcb381ee481d5cb6ffcefed227eaeb3d924714b8e827fb4dbed03693",
+   "size": 7196
+  },
+  "EZR.1.caf": {
+   "sha256": "79ce09f28f500c07c6064ed9e7bf51534aaae17f54e709d88bfe2806e1c9f35f",
+   "size": 534742
+  },
+  "EZR.2.json": {
+   "sha256": "173f927cafd1a2a63aa5366cb183d228fb1faea0638a8a1deb1e05591f97b303",
+   "size": 22229
+  },
+  "EZR.2.caf": {
+   "sha256": "fa221971fbefd175950d15dc5eba8b43b4433e79cfa3e146bded4808525ce39b",
+   "size": 1639115
+  },
+  "EZR.3.json": {
+   "sha256": "ac58c50018081d373bf05331cb53eb9ae44de975e33c4ec837a556c9734e99aa",
+   "size": 10501
+  },
+  "EZR.3.caf": {
+   "sha256": "b5a143cbf8565dce69d96da08b3cb504edbb8dabf48842b635bef1e15117b042",
+   "size": 820686
+  },
+  "EZR.4.json": {
+   "sha256": "d5cd327dda758933825d8eee88cd7ee775f21370ec7849fdb7b83973f72398fa",
+   "size": 15138
+  },
+  "EZR.4.caf": {
+   "sha256": "fcf8f67a332c46b9f2b393801fa291d9b846ca7fd69ca8e43293dc18716619dd",
+   "size": 1103978
+  },
+  "EZR.5.json": {
+   "sha256": "e7c9625295f3dbe2a2a4210e35d2dd37ae00dc6bcc264b2182b7ab06f01902f2",
+   "size": 11782
+  },
+  "EZR.5.caf": {
+   "sha256": "07ae878f5209266f82605f8107bff2c653ebbaff42baf2db95c74f7693627a2f",
+   "size": 812730
+  },
+  "EZR.6.json": {
+   "sha256": "2bd9427744c683da4c4c3734ae249a26d63a8e12bfe08f1d1f2d0e9a63b959b2",
+   "size": 15751
+  },
+  "EZR.6.caf": {
+   "sha256": "683cc8ae871a735285a620c0b922d6aa41a53a1141f16e90de67480f5caeacb8",
+   "size": 1146962
+  },
+  "EZR.7.json": {
+   "sha256": "34d4e3d579a3f76295c7cedb6e4b9576004a5adde9f296f2756b7987cf404a09",
+   "size": 16568
+  },
+  "EZR.7.caf": {
+   "sha256": "5eda64a928327fa3f7d56901d5d9029fe2730d3b8f3fc8a1a2282edd89d25686",
+   "size": 1110321
+  },
+  "EZR.8.json": {
+   "sha256": "eb2ecab8cddaa843e62d2e77445c61ccb6310fa65e0d17cef94b2b058b48081e",
+   "size": 19963
+  },
+  "EZR.8.caf": {
+   "sha256": "9040c8a12d9d11070aa1cf1bfb8e3e01c46af0c3c42e4c58fbc4d86bbb3eb3c0",
+   "size": 1529131
+  },
+  "EZR.9.json": {
+   "sha256": "f17815be7afa7d3616290cfa2800e41bd33075e015035dc9973d42611dee6113",
+   "size": 12610
+  },
+  "EZR.9.caf": {
+   "sha256": "cc1ac9f3a94eafbae6c635e7819da041691776395c3a3204761dd2d9f718e826",
+   "size": 961183
+  },
+  "EZR.10.json": {
+   "sha256": "4174ed0dec5d386655aac03bfdb98c8fc76e8c99bd68d4be89af4543f32da18e",
+   "size": 19985
+  },
+  "EZR.10.caf": {
+   "sha256": "47aa3d117fd6b5d08eceadece39299204520fa125af1f7c209b93c802c5dbef7",
+   "size": 1521749
+  }
+ }
+}

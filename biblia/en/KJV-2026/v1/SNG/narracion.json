@@ -1,0 +1,69 @@
+{
+ "id": "leida-en-KJV-2026-SNG-v1",
+ "files": {
+  "SNG.1.json": {
+   "sha256": "617dc369a16bb156233b9ed0cce785a8bc5115aad3373c11183611ae951f1ed5",
+   "size": 7193
+  },
+  "SNG.1.caf": {
+   "sha256": "32349b5c0b19111f68db33ae00e46eb37e2295e21e2d24baf98fb7b17e0c66c9",
+   "size": 418195
+  },
+  "SNG.2.json": {
+   "sha256": "f90bcdf5fb386532ee19dad9e7c0de14e83de150dec75ad9601933f8f6354265",
+   "size": 7578
+  },
+  "SNG.2.caf": {
+   "sha256": "2f2fb9c6172b41e38466d466092f62e7316d0637a23a050ffd5a135b4aa69224",
+   "size": 439277
+  },
+  "SNG.3.json": {
+   "sha256": "9c8a50963662461b4e320080f588cdcbc2a8c91ab806689f6b738f78c7df49da",
+   "size": 6115
+  },
+  "SNG.3.caf": {
+   "sha256": "c98ed1745546058f0c1f9cd8a12cd210b72db12118b51d51a79173234e214344",
+   "size": 360115
+  },
+  "SNG.4.json": {
+   "sha256": "4205a2572cf6974f91feaa53aad0dd2ec30f6796e0ccf7f0ab679658a95923c2",
+   "size": 7969
+  },
+  "SNG.4.caf": {
+   "sha256": "2764effd80618000f413b3586583c7b5b913e77a0bf98f071aaa900100a4d9b5",
+   "size": 463384
+  },
+  "SNG.5.json": {
+   "sha256": "9346c6d3f01a260273f1b75086147da4d44c5b9ddb5a91d945b33675e8b2602f",
+   "size": 8495
+  },
+  "SNG.5.caf": {
+   "sha256": "2a80f79b69de741905f8a521c957c01d994011d904de1f56b2d59ee829ede27a",
+   "size": 544646
+  },
+  "SNG.6.json": {
+   "sha256": "27d34535d803da22084ad6079bea5c7fec6b62f0e7abd491733273e3f44fba38",
+   "size": 6134
+  },
+  "SNG.6.caf": {
+   "sha256": "24f74e9c39b3511f4b29bcd3e69e3a086414b813aae4823f9d9b758a1274f1bb",
+   "size": 361881
+  },
+  "SNG.7.json": {
+   "sha256": "78bc9960e605093b751d3de160623db38fd835169af3f9fc86ecb0ed9bb275cb",
+   "size": 6281
+  },
+  "SNG.7.caf": {
+   "sha256": "73ff7c705bc8dfee3d180edc6e6f227c5963167b96f92e661aa65e99a4a2bfda",
+   "size": 340272
+  },
+  "SNG.8.json": {
+   "sha256": "e1dc95a3be10b3d78989a9c97b51e984b448ce173c8baa7e8267f8b4abe24cd5",
+   "size": 7653
+  },
+  "SNG.8.caf": {
+   "sha256": "54ce74e4ebe1e1ea5a83f9edf6ec7749570ee9fd3ca89c392fcda33146d28ddc",
+   "size": 449819
+  }
+ }
+}

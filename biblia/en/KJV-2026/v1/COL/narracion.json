@@ -1,0 +1,37 @@
+{
+ "id": "leida-en-KJV-2026-COL-v1",
+ "files": {
+  "COL.1.json": {
+   "sha256": "7ce27ee4fa7ee95581d06961584b041f8941152c7cbdf214b67ad1023c134619",
+   "size": 14486
+  },
+  "COL.1.caf": {
+   "sha256": "64e7211e8d1825fa515f1672ade8ef0536680d2950883733ddb2138aeeb7a532",
+   "size": 768311
+  },
+  "COL.2.json": {
+   "sha256": "38e6d10f3cca7910d69583d178aae59b19f1b265001caa7b6bad4d1dfb1ddf4c",
+   "size": 11168
+  },
+  "COL.2.caf": {
+   "sha256": "2dce32b061f34f28b4112605d1348213bd308ab376781a08f26d15ad79905f5e",
+   "size": 615580
+  },
+  "COL.3.json": {
+   "sha256": "2006f31d35223e12fb1227bca194763c5d0095891b5cc6f49e4dbce4f571c957",
+   "size": 10345
+  },
+  "COL.3.caf": {
+   "sha256": "05ff442e91d6814802015a25a17f71aa15ca26d659d60d9f9fa25cad5a63857d",
+   "size": 561948
+  },
+  "COL.4.json": {
+   "sha256": "b43bcae4b2ee7d30ee22774a07d48cb35ed534ef76e2c7082f8073c45bef900f",
+   "size": 8261
+  },
+  "COL.4.caf": {
+   "sha256": "7e2ab54abb6300cf94b7fa430328dc8de3c5dbe0ddebc625e88dc9b02ce2e1b8",
+   "size": 464987
+  }
+ }
+}

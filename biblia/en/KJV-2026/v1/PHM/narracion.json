@@ -1,0 +1,13 @@
+{
+ "id": "leida-en-KJV-2026-PHM-v1",
+ "files": {
+  "PHM.1.json": {
+   "sha256": "6f0ea945f2131d7ea9b299de670bb4d957c17ca49a973b805d3a9106dc7dbce6",
+   "size": 9895
+  },
+  "PHM.1.caf": {
+   "sha256": "0e084757afb3bbac8ad13de215b5030814dd58639780578f2301abfe1ef88375",
+   "size": 530477
+  }
+ }
+}

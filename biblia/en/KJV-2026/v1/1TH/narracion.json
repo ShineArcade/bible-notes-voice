@@ -1,0 +1,45 @@
+{
+ "id": "leida-en-KJV-2026-1TH-v1",
+ "files": {
+  "1TH.1.json": {
+   "sha256": "a9e4a1617744ada4dfa574b5cae85252283d3b82d1fe2c28447a09b239258dce",
+   "size": 5395
+  },
+  "1TH.1.caf": {
+   "sha256": "d0da75f1779e613df1c2778744c97f46155743a249f9e6f168e06d149bbe1b37",
+   "size": 290858
+  },
+  "1TH.2.json": {
+   "sha256": "b2d3f5ba1c19bd4c68bf647f1d74b1193c6a46f8c0b3e47c775d00eb850b4704",
+   "size": 10415
+  },
+  "1TH.2.caf": {
+   "sha256": "3ea55a21b004b2263400ad0c99ac150a57f51b94518547074729f336de900f3e",
+   "size": 569449
+  },
+  "1TH.3.json": {
+   "sha256": "8af562cea405686fc5cb74a65fa08d98e5701eb234e5e9294c37cdaa15b9c7fc",
+   "size": 6397
+  },
+  "1TH.3.caf": {
+   "sha256": "4e3906ca0df562698c6685e0afc008242ce7c3ada1f56a99a2b74d24d2bdb5ba",
+   "size": 356100
+  },
+  "1TH.4.json": {
+   "sha256": "482d13a3d52ac8658a541cdfb6a797c2e52ba045e89401df44fca4f66c32d138",
+   "size": 8615
+  },
+  "1TH.4.caf": {
+   "sha256": "7526221f32713ed238f40a81be96ff55d5c6be9a94ffed3c2df1d9d1bcffb080",
+   "size": 462202
+  },
+  "1TH.5.json": {
+   "sha256": "5284e4a0e74cb5ab435ff719f865a8ceef8b298e42f85845a2e707eb5e939af8",
+   "size": 9799
+  },
+  "1TH.5.caf": {
+   "sha256": "5b1c4a7bd144d47e8de1ab19312e78c4f6fce8ab7dd301ea3c39a635be48116e",
+   "size": 506229
+  }
+ }
+}

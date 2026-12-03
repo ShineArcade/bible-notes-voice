@@ -1,0 +1,277 @@
+{
+ "id": "leida-en-KJV-2026-DEU-v1",
+ "files": {
+  "DEU.1.json": {
+   "sha256": "02743f8e57a28fb8dfeac7e42c2318f0acb6e9270560b96eea86041fd4715c72",
+   "size": 27274
+  },
+  "DEU.1.caf": {
+   "sha256": "b8d5ece499cd5358ef666aeb8dda2a1db8c4011a647799f1dc42aeb2ef0f15ea",
+   "size": 1458303
+  },
+  "DEU.2.json": {
+   "sha256": "46f86bfc25ed449460cb9c45df5e238e76a3bcf25c29748b915553ec7592203d",
+   "size": 22017
+  },
+  "DEU.2.caf": {
+   "sha256": "17da0f6d7cd86d7f24a5a036b3f40477abcdcad6999336ad816296f090a87347",
+   "size": 1201079
+  },
+  "DEU.3.json": {
+   "sha256": "75c10eb7dc5d97259b8b29028eac2f56a81ca74fff7891edecf09c3806ae262e",
+   "size": 17551
+  },
+  "DEU.3.caf": {
+   "sha256": "81ffce64d759e2fdf453e7437eb3098e0dc87cfd830e9a24149991337c30d8ce",
+   "size": 965007
+  },
+  "DEU.4.json": {
+   "sha256": "b0910164943e64066d2078c20ed943cc1194b61a7e71832fdb24bd41d199fedd",
+   "size": 32325
+  },
+  "DEU.4.caf": {
+   "sha256": "7d1bf171724e56fdbc6bb92c4cdb37d259238478b2304e29f60a8a4ed0469b86",
+   "size": 1723580
+  },
+  "DEU.5.json": {
+   "sha256": "67937794564b5e6c81ff692e8315ba74bea16a03d4a07ef0ea0c30d7962e1069",
+   "size": 19735
+  },
+  "DEU.5.caf": {
+   "sha256": "76946b451b541198bb58bd91c6e4190ad3d06347fe6d1b0d8faef26efecebb5e",
+   "size": 1012766
+  },
+  "DEU.6.json": {
+   "sha256": "89f105cb8c3aca4964de4d40251f132b2d1d7bc14e56d75da8be8b6e2decf1ad",
+   "size": 13798
+  },
+  "DEU.6.caf": {
+   "sha256": "2e915c10ad151eb79ca5f22445cbaee9042f0b39917f38752eec4808f8b450ad",
+   "size": 704716
+  },
+  "DEU.7.json": {
+   "sha256": "399f19c147f119074aec97169755e57272b380e3b40738638534945be0d82c72",
+   "size": 18006
+  },
+  "DEU.7.caf": {
+   "sha256": "8f9f1ee413a0706122bced98ba086070ef492a84b1dc706760fea5831c595daf",
+   "size": 955488
+  },
+  "DEU.8.json": {
+   "sha256": "5b031301dfd7fad7a4de8deefea2ae59cb8a0fa639c400633956ab543ec0d479",
+   "size": 12115
+  },
+  "DEU.8.caf": {
+   "sha256": "783ca15dd46cecbea7dacb0c231450bfd2e2f2c869319dc5fdc5a4ce1a2404ed",
+   "size": 648965
+  },
+  "DEU.9.json": {
+   "sha256": "8d2d4b9c20a1b29167f44a6ed3eb8dec82fc3e71b507fcdca4cebffa3474154b",
+   "size": 20588
+  },
+  "DEU.9.caf": {
+   "sha256": "1a0292d0e500318b50aebda9d32f8ac4137613ab9817489b3a44d08bc2ebfa10",
+   "size": 1098014
+  },
+  "DEU.10.json": {
+   "sha256": "61ef8003fa936d30063f25a254125beccdad386bacea9af906ca81f40d6918ea",
+   "size": 12853
+  },
+  "DEU.10.caf": {
+   "sha256": "b199495840b13cafbd128385a5e693f705ed3f13b2bde0412adad9f4f5fff76e",
+   "size": 681036
+  },
+  "DEU.11.json": {
+   "sha256": "e1d11eda75dafc919b30f709a211e59d12005fcdaa19e3a4e5de601f3bd2bb85",
+   "size": 20237
+  },
+  "DEU.11.caf": {
+   "sha256": "84f9532437fa7cc093070c590bf37ee9c31a299ad7e4c5b835dce15af744b696",
+   "size": 1016580
+  },
+  "DEU.12.json": {
+   "sha256": "479aff590bf92b34288df301df212cdd10d2d9a451003f5dc96bab22c63e83af",
+   "size": 22507
+  },
+  "DEU.12.caf": {
+   "sha256": "5dbcd6f3fdbfcf1a34c09c9afa5e15587e167133f77b5c1435388b4016f5a808",
+   "size": 1171897
+  },
+  "DEU.13.json": {
+   "sha256": "88d23e432d1a47d329ab14539c12ed710b7a0559e59023b0802c3c95e625890a",
+   "size": 13182
+  },
+  "DEU.13.caf": {
+   "sha256": "c431de684ebfd865f68f8a02dda4c61f7c83a03fdcdd1ca3e703bd6719029e23",
+   "size": 685213
+  },
+  "DEU.14.json": {
+   "sha256": "8c849e4822f5085cd628012d227c386dd5bb5f57230d66908522aac19f205be4",
+   "size": 15330
+  },
+  "DEU.14.caf": {
+   "sha256": "012e46b7b5cb3a90619efbc734f60fdbf26d2476ec9d6a9e550c577a74a0cb6e",
+   "size": 793885
+  },
+  "DEU.15.json": {
+   "sha256": "8ec0c25b22b9b3547a0c3feeaa941ee4a7f4f64aafa6e53d0495f7479f0d953c",
+   "size": 14930
+  },
+  "DEU.15.caf": {
+   "sha256": "c1337b9661b0dec5c8e4ace2e3db7cc44c30d1f1d3d743badec75b3c89e0927f",
+   "size": 747071
+  },
+  "DEU.16.json": {
+   "sha256": "0e40973ba87875dcfd52f2d9313250c9b51b033d8a027d3a29780cb2b596605b",
+   "size": 15109
+  },
+  "DEU.16.caf": {
+   "sha256": "bd9f88415aee169ea0aa7fbf38f03639bdd000f7c4a24c2ac6f8d7a60e5f56e1",
+   "size": 796383
+  },
+  "DEU.17.json": {
+   "sha256": "c77db8644e8827c3743380c6a4b00bb70c54a46950ccd3f60c542b686d8742be",
+   "size": 14942
+  },
+  "DEU.17.caf": {
+   "sha256": "81878d2cad9c279095b4e0591ccdbb12c8c030cce288c069534f6a60377facbc",
+   "size": 775568
+  },
+  "DEU.18.json": {
+   "sha256": "0bc8063132edbde17c89d58f85de60cea09e72316f0192fabaf77f2a52822c44",
+   "size": 13036
+  },
+  "DEU.18.caf": {
+   "sha256": "a221bd7741f1de49a3c873f174862bdda19d34dd454684634bad225336ccf1ea",
+   "size": 684860
+  },
+  "DEU.19.json": {
+   "sha256": "5cd0d9e714506545af99f1b30caa2d028be48e4a102d3b2535fa0fe372132bf9",
+   "size": 13004
+  },
+  "DEU.19.caf": {
+   "sha256": "5b44a44cf6ab3f6cb162fdf23c25636ef19ffa579c941988ab77c17449e412c6",
+   "size": 698530
+  },
+  "DEU.20.json": {
+   "sha256": "c1ac49ab86c04c839c3560a970b63110455d6219be11e1c8298b134966455fd3",
+   "size": 13634
+  },
+  "DEU.20.caf": {
+   "sha256": "49142070d6aed6ca1fdd1b7c084b2cee2f2872c55ed5b480e33aa76f20207f42",
+   "size": 718265
+  },
+  "DEU.21.json": {
+   "sha256": "e1a896302dc96433ae5a973a4b371b528626f69a43e69272be38e4d34519b2f1",
+   "size": 15355
+  },
+  "DEU.21.caf": {
+   "sha256": "cd12ef618bc606970401d3beffb503718e2783d4cd6cf72cc395fcd867ef1006",
+   "size": 785058
+  },
+  "DEU.22.json": {
+   "sha256": "091981517030070cf029c1a31ae4d7537f122a6c6dc3f9580db5a8fe9f05c66d",
+   "size": 19289
+  },
+  "DEU.22.caf": {
+   "sha256": "328f84330061880445eb486bb3984384ae2831ab2e5add359c69dd557d67b94a",
+   "size": 976329
+  },
+  "DEU.23.json": {
+   "sha256": "261a84cde749244228c080fddd6d2c0e31cd0302275cb446dbb16188324cab44",
+   "size": 14736
+  },
+  "DEU.23.caf": {
+   "sha256": "7fc8f4991f85223442117f33a5aa16d585a88b1a77f32cabfd0f0237d82206fa",
+   "size": 759266
+  },
+  "DEU.24.json": {
+   "sha256": "c1558c5bcdf9514ef265f8fe8bb84eebf914cf2ba08fb587c6f65c8ba7e803e8",
+   "size": 14380
+  },
+  "DEU.24.caf": {
+   "sha256": "6c719e518c787aaf9b82251a731e40bf091ab1f910c2ffb93f7945195f4a3065",
+   "size": 734591
+  },
+  "DEU.25.json": {
+   "sha256": "4e9f523d4b3eade68167a516472253e40670e6ea106747b00a11008b716cff92",
+   "size": 11880
+  },
+  "DEU.25.caf": {
+   "sha256": "b880efbfafde8ffc494b95653c4b899bec2c7b21d85dde766b913c13003c7c0d",
+   "size": 605342
+  },
+  "DEU.26.json": {
+   "sha256": "10f7572ae78208d051ca4c6bd7411dbcd5895b7f4ad2a44e43fa4e74a0013d05",
+   "size": 14009
+  },
+  "DEU.26.caf": {
+   "sha256": "32e61f99d453b007dc5ef27d01967d8b08fe1dd69e1b01de758e87a1c61189eb",
+   "size": 736218
+  },
+  "DEU.27.json": {
+   "sha256": "fef33150ae27ba24feaaff11b1b0632df0bed69ef439901cb33dd7426f802a0d",
+   "size": 13132
+  },
+  "DEU.27.caf": {
+   "sha256": "00371095531e6e922bb1b4f1c9f4dbcba8b8ba16114562c331a3d2495d09dc61",
+   "size": 708370
+  },
+  "DEU.28.json": {
+   "sha256": "343f166fc61262998411c6663223741b0475f10def6d2e2f5b36afc7c684a367",
+   "size": 44861
+  },
+  "DEU.28.caf": {
+   "sha256": "5903fc68353728ef8147f9d9d3d376fe79fcad636c6c7d34f787e0f69714221f",
+   "size": 2300614
+  },
+  "DEU.29.json": {
+   "sha256": "f77f576fe7127ebeb0a789f8f7d06712775e3cd0bc23a4f11b6fe5c7a3d32a38",
+   "size": 18141
+  },
+  "DEU.29.caf": {
+   "sha256": "baf6dde4a1834f624f8d42eb72c5b73787ef73ee2ffb140ab44c7b46fca2201a",
+   "size": 958739
+  },
+  "DEU.30.json": {
+   "sha256": "4f5acba3aff30199a1a074af265da23887af110a0006864f7012c7295b0a3141",
+   "size": 13875
+  },
+  "DEU.30.caf": {
+   "sha256": "d56deab66258808f1cf4bbc26675974af3121b659e76dd4c6cc8c59bf4cf500c",
+   "size": 711049
+  },
+  "DEU.31.json": {
+   "sha256": "995a78e21cbb6a05efce4e91ae02fcaf82e78f31c96afada68eba3b71f1a39c3",
+   "size": 21977
+  },
+  "DEU.31.caf": {
+   "sha256": "feca4db9686f825c6b482c469e585abe5f7085f4c17cd34e9a5909560cb86e41",
+   "size": 1209878
+  },
+  "DEU.32.json": {
+   "sha256": "a6e3eb807128cf4b3235af4a51dbdddf249b50ac9f7a32db36e3b131b1e09ca1",
+   "size": 28546
+  },
+  "DEU.32.caf": {
+   "sha256": "aff7a5b7e338514a540fbfbb370654770e650fafc7340f1a904d62bd0c3b81b0",
+   "size": 1554337
+  },
+  "DEU.33.json": {
+   "sha256": "9fe41a60f88f614669e9ff1fa07b0e0ba2388b6c55757c92c14e63c1156bdc2f",
+   "size": 17409
+  },
+  "DEU.33.caf": {
+   "sha256": "00e8532e04debbcbc36621b00220c5e0d1d5a21b2bf2d31e4be76173f3ac4176",
+   "size": 937640
+  },
+  "DEU.34.json": {
+   "sha256": "d07fd7616ee7e292361c419d0d6244f792db2735efe1d18c88870818cc9418fc",
+   "size": 6683
+  },
+  "DEU.34.caf": {
+   "sha256": "5369141730b6d61c1411307eb8bd3b8544516edb96d03dbe6eed6fec2bfd523e",
+   "size": 417882
+  }
+ }
+}

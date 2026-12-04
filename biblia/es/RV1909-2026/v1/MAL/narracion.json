@@ -1,0 +1,37 @@
+{
+ "id": "leida-es-RV1909-2026-MAL-v1",
+ "files": {
+  "MAL.1.json": {
+   "sha256": "3da6c5b9c16045e8927657f3aa305fa17ff969241abf4d41f89a0b0904a26d97",
+   "size": 9212
+  },
+  "MAL.1.caf": {
+   "sha256": "6b923de49cce810d10b8bf0e6008079d1343e9877bb59938442212adc25c2899",
+   "size": 699906
+  },
+  "MAL.2.json": {
+   "sha256": "19d00286bd0b32350155c4f463a0a10ac0142fbae25531103f2a727736ab9c8a",
+   "size": 10918
+  },
+  "MAL.2.caf": {
+   "sha256": "e9c8df827ede3f55e4f8c280a68b2d3865a2db3195be26f97ce5cc0240b54fa2",
+   "size": 792427
+  },
+  "MAL.3.json": {
+   "sha256": "eacb334f3a850d7734f2d696d7586caa4a55b82887c922030efa66d3e9e7bc0e",
+   "size": 11313
+  },
+  "MAL.3.caf": {
+   "sha256": "4b6b6d16bd27547e7c98ebab2ded7ecebff422ca9967ed44de945caf48e74961",
+   "size": 796462
+  },
+  "MAL.4.json": {
+   "sha256": "ba550385b6b747d4351c9f44320fbf6205cb595d939161c515a541874cf4233f",
+   "size": 3606
+  },
+  "MAL.4.caf": {
+   "sha256": "98c660c23f651841434f8392f97833349891fa5a19bf86ea38666473468123f5",
+   "size": 258498
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "id": "leida-es-RV1909-2026-MIC-v1",
+ "files": {
+  "MIC.1.json": {
+   "sha256": "215fd4df8e63e53ca1b36b86e642b4bb3bb21a09675e42f6cb7108bb0ced3730",
+   "size": 8267
+  },
+  "MIC.1.caf": {
+   "sha256": "d2886b2765294b6748b85b5544122a7f101a5d9457a6a664c9685ad7fa0788df",
+   "size": 626966
+  },
+  "MIC.2.json": {
+   "sha256": "23fe6dd76db16484980de41d72dbafad97dbb23399a2445a005d906b4049372b",
+   "size": 7416
+  },
+  "MIC.2.caf": {
+   "sha256": "ab3c2ddde5a965437b82a54c09f7ddc670479dba6c438214a41206c945a7e3d3",
+   "size": 531526
+  },
+  "MIC.3.json": {
+   "sha256": "03fbd52b6d9f6f29d4d3b9b4be1c2fb5671471d6d78aaa2647da795099722e8c",
+   "size": 6640
+  },
+  "MIC.3.caf": {
+   "sha256": "6874439672b1ea4eef366d35103bdbfb5cb1e8ebe67854b613d12e8530904668",
+   "size": 502673
+  },
+  "MIC.4.json": {
+   "sha256": "35f34b304fce7fdc2a284d5ddbdbc0aad0eef3de604b199870e4f1e26526f7d4",
+   "size": 8338
+  },
+  "MIC.4.caf": {
+   "sha256": "dd9e5c1c4bcbc3100c8d53583232cdf0a4a984d5b0e318330cdd9d59aebe15b7",
+   "size": 618625
+  },
+  "MIC.5.json": {
+   "sha256": "116dbc4967f2877a313715ab968d182fbbcc8e4f27cbaa389dcbc17cb2f8f108",
+   "size": 7895
+  },
+  "MIC.5.caf": {
+   "sha256": "7fe005dc1e07516e362d307ee96e659adb020b591f47c8c593e3e9dc01f7889c",
+   "size": 580404
+  },
+  "MIC.6.json": {
+   "sha256": "62c6b9077785a0c3435ffa58cc8cf78240e44f7284e32be127d4862d671ad653",
+   "size": 8216
+  },
+  "MIC.6.caf": {
+   "sha256": "6ebbc80f8ec158e5427a0f44ecf109cb9619c52963ac27bf5e89867aa837520e",
+   "size": 563449
+  },
+  "MIC.7.json": {
+   "sha256": "c3c79ca31beb1f61f05e0ac51148a88adde40d59f6e12d9273e8e6eb712ceeb3",
+   "size": 10447
+  },
+  "MIC.7.caf": {
+   "sha256": "a46c8d9cc8fa1ea9dcac56a87dc3b9d6c6d98fb57389855b2b93a4724f1e8213",
+   "size": 797409
+  }
+ }
+}

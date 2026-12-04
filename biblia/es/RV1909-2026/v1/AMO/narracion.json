@@ -1,0 +1,77 @@
+{
+ "id": "leida-es-RV1909-2026-AMO-v1",
+ "files": {
+  "AMO.1.json": {
+   "sha256": "29a42d379b96479a0250a498e04f726f69b3d8e67751341048e32bbafbc8ef7c",
+   "size": 8115
+  },
+  "AMO.1.caf": {
+   "sha256": "e0f3e66caf7a348bd80bbf375cd03eb3115a1caf633b1dbdd99ffc4047a11cff",
+   "size": 598674
+  },
+  "AMO.2.json": {
+   "sha256": "a395392abf241a8ee430d529a1216b031027bdb5379d5c655ac6152851ca4b22",
+   "size": 8437
+  },
+  "AMO.2.caf": {
+   "sha256": "3094fe571383614de60aa8066288400e25b587ce2d190a657b367b348d6734ac",
+   "size": 596585
+  },
+  "AMO.3.json": {
+   "sha256": "25d99ca65f641e738db56c6a701688c753aca591d57f1b73892648add0df50f7",
+   "size": 7771
+  },
+  "AMO.3.caf": {
+   "sha256": "0c06a2ae2cc6bce4feed81d41515283576f5cf8277655160d51d822542892330",
+   "size": 551997
+  },
+  "AMO.4.json": {
+   "sha256": "7cb5e954b5ad1f9440615b88d61faeb94292546c4a6d0e2b41577f0637ad339e",
+   "size": 8182
+  },
+  "AMO.4.caf": {
+   "sha256": "ceefd351154b1a71e19adb0ba1f5eafc30da6ef3fa2707f42ca369ca58338bbd",
+   "size": 618376
+  },
+  "AMO.5.json": {
+   "sha256": "97bb3518731200191051005aa1a47456fa6ff9989dc8839a61fd6d1c4976bd9f",
+   "size": 12770
+  },
+  "AMO.5.caf": {
+   "sha256": "90366f0d3aeb7718941d905a1356d9769782ac7f37285b7634143921382be1af",
+   "size": 906157
+  },
+  "AMO.6.json": {
+   "sha256": "1c997cadc812e3c15f87424d864e2a073d0d66e160d83d725748cc4925aef71a",
+   "size": 7596
+  },
+  "AMO.6.caf": {
+   "sha256": "4e1c02323e722d6157ca9c53b014106eeec4fb9528f5de3c1d5145e5191f235e",
+   "size": 569810
+  },
+  "AMO.7.json": {
+   "sha256": "de663955bdd8032fb69bae2d81b898eb644136e7a8256f1285d70067822fa71b",
+   "size": 8816
+  },
+  "AMO.7.caf": {
+   "sha256": "488e2a121dd5d63e377695fcd21397cd6960d1109494c2da53014b02f66e7a2c",
+   "size": 654895
+  },
+  "AMO.8.json": {
+   "sha256": "943f60d56db8e98485550ec1a44a72fe656957467be44b6805110243dfc3b6db",
+   "size": 7485
+  },
+  "AMO.8.caf": {
+   "sha256": "ea98860d77d71bf8e0aff861b7034559855336f905b900310170e543259ae365",
+   "size": 533751
+  },
+  "AMO.9.json": {
+   "sha256": "639ac0b9c677d4cf76db97e8122ab18b9f6d028f81a295bf0dddfeae0cf99417",
+   "size": 10067
+  },
+  "AMO.9.caf": {
+   "sha256": "1752f85dd094cc6699dac37ba9f9d0210dfb46a104e6a75a9c48faf76f3cf17a",
+   "size": 704509
+  }
+ }
+}

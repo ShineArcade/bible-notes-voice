@@ -1,0 +1,13 @@
+{
+ "id": "leida-es-RV1909-2026-OBA-v1",
+ "files": {
+  "OBA.1.json": {
+   "sha256": "6060d5bc0a6caea63c3e8e475be3f254d4ebb94d35cc4879082c4927e675368a",
+   "size": 12475
+  },
+  "OBA.1.caf": {
+   "sha256": "a34c4bdaa206c73b72cea0b136c0030693862a29ea0e9862ce920fa69188a899",
+   "size": 904193
+  }
+ }
+}

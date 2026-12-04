@@ -1,0 +1,29 @@
+{
+ "id": "leida-es-RV1909-2026-JOL-v1",
+ "files": {
+  "JOL.1.json": {
+   "sha256": "343eeaeb189431d340821c5506014ffbb06d4ee26a6d85b5d1533d6f892fa953",
+   "size": 9684
+  },
+  "JOL.1.caf": {
+   "sha256": "357281f87db72d078dfbf296c62aacfa9d454688762eae9859c6fc75aa88b60b",
+   "size": 723422
+  },
+  "JOL.2.json": {
+   "sha256": "eddb429b9309911fef2626d6838862f5004e9ed8dcc07b1d91da683621aa172e",
+   "size": 18113
+  },
+  "JOL.2.caf": {
+   "sha256": "e230ee4c1010a5f9dc1277d80807eb86fae20c9e537f1cd43ad869f9bf63b61b",
+   "size": 1363409
+  },
+  "JOL.3.json": {
+   "sha256": "59e745dfbf69dafd56e803d86542b9dc2a9017cb0d4d6a0f305a11f8ae1c5334",
+   "size": 10968
+  },
+  "JOL.3.caf": {
+   "sha256": "053bf266d9225113a5c351732b0e8ff5f4c9c819339cd5dc969d98116c15a756",
+   "size": 804919
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "leida-es-RV1909-2026-ZEP-v1",
+ "files": {
+  "ZEP.1.json": {
+   "sha256": "8180b393f436b0f98fcae658df0205d862cf6e354eb5e5c0deff63fbdc0a1d21",
+   "size": 10564
+  },
+  "ZEP.1.caf": {
+   "sha256": "2e09cd9a1eec6bea2180774243bacd8793200736162db82cfb028426f07cb997",
+   "size": 793164
+  },
+  "ZEP.2.json": {
+   "sha256": "d3bbb956692699c79b4caf708672743dc7d325d5213fbe64fe9032f146d93002",
+   "size": 9019
+  },
+  "ZEP.2.caf": {
+   "sha256": "d7ad4c0ec590855c3c74ba625a533abd8377275823e81a95625e72030e36035e",
+   "size": 692061
+  },
+  "ZEP.3.json": {
+   "sha256": "f45101e084139bc6cbc0ae9b5e790970233d3e9483e501cac472712920a84ec1",
+   "size": 11205
+  },
+  "ZEP.3.caf": {
+   "sha256": "f5a99beb28873d85d2aeccfdfc8bf194bfa830dad076034042ce99be9396169f",
+   "size": 852942
+  }
+ }
+}

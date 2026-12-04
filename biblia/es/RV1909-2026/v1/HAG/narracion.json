@@ -1,0 +1,21 @@
+{
+ "id": "leida-es-RV1909-2026-HAG-v1",
+ "files": {
+  "HAG.1.json": {
+   "sha256": "acc092b0917acfe48dd3979e3baf87e7fbc135299f3edf3633fb627ed6e5e7e9",
+   "size": 8820
+  },
+  "HAG.1.caf": {
+   "sha256": "dedc321169dc2201271293b9737dbb321c1259a2b4bf5e1c2a48b58516420513",
+   "size": 669386
+  },
+  "HAG.2.json": {
+   "sha256": "ceac676c9bc567026efac6c15932128add3c66b6d6ae06a894d2003f7275a942",
+   "size": 13556
+  },
+  "HAG.2.caf": {
+   "sha256": "e9bfeee7e75fb401d90834df36c7de9fe830d446ab5f0bc3e718ff21d1a79b78",
+   "size": 1001156
+  }
+ }
+}

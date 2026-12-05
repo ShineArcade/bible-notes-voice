@@ -1,0 +1,21 @@
+{
+ "id": "leida-en-KJV-2026-HAG-v1",
+ "files": {
+  "HAG.1.json": {
+   "sha256": "50f3b75d1c196669e584f1cff7012f50a814132a1c45b6151c92723c17a8ec32",
+   "size": 9548
+  },
+  "HAG.1.caf": {
+   "sha256": "bd940759e5c2389cbe74ef185c18a13d22d9419efb5db35e49012fc4b822c4e1",
+   "size": 581135
+  },
+  "HAG.2.json": {
+   "sha256": "34f8736909dd09b11a3deac5266bed8fa9d63800ba69c10588adc53e677f2d61",
+   "size": 14397
+  },
+  "HAG.2.caf": {
+   "sha256": "716abc882af4f41118d5a773832f79f221ddc197a7a66a0d373d86b28f4e9c7c",
+   "size": 835675
+  }
+ }
+}

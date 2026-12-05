@@ -1,0 +1,13 @@
+{
+ "id": "leida-en-KJV-2026-OBA-v1",
+ "files": {
+  "OBA.1.json": {
+   "sha256": "178f3b324f81d8f0ee1cd6ab58c20b3c8e443331fd1fb5517c10a14e234d8c11",
+   "size": 14298
+  },
+  "OBA.1.caf": {
+   "sha256": "1e126274888d4f4b753316bd63b794c13ee5d9b9f72c9e44f94c34b155db5730",
+   "size": 806396
+  }
+ }
+}

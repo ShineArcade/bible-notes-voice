@@ -1,0 +1,61 @@
+{
+ "id": "leida-en-KJV-2026-MIC-v1",
+ "files": {
+  "MIC.1.json": {
+   "sha256": "fc6f8f1ef43da18ce85a58441b30daff25ceb891e7e8e1a7101d9f51dc5885d5",
+   "size": 9698
+  },
+  "MIC.1.caf": {
+   "sha256": "16d2f2da74d0c097e14849fb60cd147e34b40d3a1c94781e2099bed3e7829744",
+   "size": 588237
+  },
+  "MIC.2.json": {
+   "sha256": "781c4ca9e2df110d01a26b19cef1d27657c761f0305b9baf440dfb10666199f3",
+   "size": 8422
+  },
+  "MIC.2.caf": {
+   "sha256": "fd53154e50932c1205a215e38301c7cb2322d6fafb0eb9e1957aec841cde9dd3",
+   "size": 497234
+  },
+  "MIC.3.json": {
+   "sha256": "6d5331923c1062f0789557e6a6a2f6d5fd895d42bad984a7a93c41d6fd081566",
+   "size": 7425
+  },
+  "MIC.3.caf": {
+   "sha256": "129929861aa3e19e37f7e7b82b980a753011726729f8a183bb6bce38552cae87",
+   "size": 445796
+  },
+  "MIC.4.json": {
+   "sha256": "20a01244a47d3c168c8bdf9096f589576e7d51ebead31764636ba9abb7ba9a90",
+   "size": 9885
+  },
+  "MIC.4.caf": {
+   "sha256": "feb555a41e2ced6dc978e6707dc683ca3bd4493cc7d2858bc6f9fcfc857fc3e4",
+   "size": 589519
+  },
+  "MIC.5.json": {
+   "sha256": "1f02bdeb7dbdb2f248d005189b1f0d5ba4d2fbcc38c6aa691503d2c664858e92",
+   "size": 9457
+  },
+  "MIC.5.caf": {
+   "sha256": "e95fbb6968931e8d8bd3a889fd5259f7cccccf71b68f1b607f4e0ccada4d4905",
+   "size": 560310
+  },
+  "MIC.6.json": {
+   "sha256": "7731902ac0b717b90eb832c7d10d6951d82374f94fd562c19ebc431e85542253",
+   "size": 9421
+  },
+  "MIC.6.caf": {
+   "sha256": "acf7369b228b5464308e9efa84899eac52a8f81d0dc2581fafbaeca045e4edfd",
+   "size": 538369
+  },
+  "MIC.7.json": {
+   "sha256": "76a0069fdf961f2b7d51093fe7b33b19e79d4ea1e332895b826ef028722cfb5b",
+   "size": 12458
+  },
+  "MIC.7.caf": {
+   "sha256": "8e80883b4e522c1d8e91600dfe5e1a59cfea5c4a0474aa758108559688e68d03",
+   "size": 761561
+  }
+ }
+}

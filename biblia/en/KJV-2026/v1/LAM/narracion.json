@@ -1,0 +1,45 @@
+{
+ "id": "leida-en-KJV-2026-LAM-v1",
+ "files": {
+  "LAM.1.json": {
+   "sha256": "e700a820bbb1b82871686bcc9a768485bce972341bfa230eee9431db8766bab8",
+   "size": 16274
+  },
+  "LAM.1.caf": {
+   "sha256": "38f1aab21071b04fa6d54a9cff2ec75d35a5d9450e43c8b22eeb812a7f2bcd9b",
+   "size": 1018407
+  },
+  "LAM.2.json": {
+   "sha256": "f4d56c3a92b07011245beaa037a8559a8404e7ed2c716d32e92e91e13ae4da34",
+   "size": 18598
+  },
+  "LAM.2.caf": {
+   "sha256": "4c8bd70e0b3233dc77fb9ec90c4ec8386262b417f4a7d772a73ce05ac38d11df",
+   "size": 1111855
+  },
+  "LAM.3.json": {
+   "sha256": "a1578c68bccef0e7509443d95019992a265d0b200b6e756a7ada0131cb7d72fc",
+   "size": 20771
+  },
+  "LAM.3.caf": {
+   "sha256": "6e6e64b2622d4b0fa04cc141330231e393bb281ccd6e01d97fa8f23d39842395",
+   "size": 1136117
+  },
+  "LAM.4.json": {
+   "sha256": "1a15ba16df817d2e612307601ba87097d13ebad320f36c58841c0ead58a356ab",
+   "size": 12977
+  },
+  "LAM.4.caf": {
+   "sha256": "2187f348bc3ccdbe4d312d8a140e5868c9be91076a27faea70c6d4c97f363219",
+   "size": 792753
+  },
+  "LAM.5.json": {
+   "sha256": "0a779900cd8ac931a08c5573f46756af1aca5356efc08f8e4684f66b7d79f2ea",
+   "size": 6905
+  },
+  "LAM.5.caf": {
+   "sha256": "87a7c5cdb86adbd97af91c2c1a3c507292000709a690726235b56752850bb3cf",
+   "size": 397859
+  }
+ }
+}

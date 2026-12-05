@@ -1,0 +1,37 @@
+{
+ "id": "leida-en-KJV-2026-MAL-v1",
+ "files": {
+  "MAL.1.json": {
+   "sha256": "176e7be5a9e8516a11c668a9239202561d06b8f4066d165c9d8e7b29654c3ecb",
+   "size": 10279
+  },
+  "MAL.1.caf": {
+   "sha256": "a371c5e8f8e1d882b1a5b715df2215ae0bce289fb5d74d0143b5b5d928444307",
+   "size": 622968
+  },
+  "MAL.2.json": {
+   "sha256": "7fea82524b4b842b354f86d97210954c71be3da1ca15f94b802606d4f747ae13",
+   "size": 11618
+  },
+  "MAL.2.caf": {
+   "sha256": "623e36c7625e2aa88a69e4315bab504e84f8c64ca103923cd45cdbb3ae2d6e5b",
+   "size": 693332
+  },
+  "MAL.3.json": {
+   "sha256": "160cadb091a33611bb5c64c6672dc1fd1b73a833ab6b1c4217f0d2755d20d98c",
+   "size": 12054
+  },
+  "MAL.3.caf": {
+   "sha256": "9cba6eeda6bdc45e857a96543c05db4e4e4ec3456f96e654f651133d966cc96c",
+   "size": 727632
+  },
+  "MAL.4.json": {
+   "sha256": "3b6af5fc2f769c736a9b54c0e148c52bc5da2867dd2dce8e7757a84823eeefce",
+   "size": 3831
+  },
+  "MAL.4.caf": {
+   "sha256": "ff55bbc260d92fb52c3269fc4dd7ee7638ec1e1a16b93be99ee6492f612571ff",
+   "size": 223609
+  }
+ }
+}

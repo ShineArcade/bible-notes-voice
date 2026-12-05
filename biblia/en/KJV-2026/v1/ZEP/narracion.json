@@ -1,0 +1,29 @@
+{
+ "id": "leida-en-KJV-2026-ZEP-v1",
+ "files": {
+  "ZEP.1.json": {
+   "sha256": "c62e5246f9cead661977da4a50d684bd0d0b6f43dc3126b47d62f641753e14c1",
+   "size": 11762
+  },
+  "ZEP.1.caf": {
+   "sha256": "ad5ea02996d265a8ad051482fc2dc070ef2e784e42dfbc15bce8476d69bf2618",
+   "size": 695408
+  },
+  "ZEP.2.json": {
+   "sha256": "a12df4c3894f79791102af677d675452c83658f0e5dc5d6be8d07dd44a0f4aab",
+   "size": 9999
+  },
+  "ZEP.2.caf": {
+   "sha256": "228a5e61a47a4f15bd2219bc50fe61c47b6cfed88fc57c8fcc3204e5ba11cb85",
+   "size": 640524
+  },
+  "ZEP.3.json": {
+   "sha256": "1e532a2dbe4d64abd8cda191745cba621e8b370b7966a9c2fcf39c127f434080",
+   "size": 12806
+  },
+  "ZEP.3.caf": {
+   "sha256": "987cf2a2cd61a97a234437471605e2066db24e527178f2f0139aad9d39c31089",
+   "size": 743317
+  }
+ }
+}

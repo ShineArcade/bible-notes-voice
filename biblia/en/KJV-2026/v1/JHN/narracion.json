@@ -2,12 +2,12 @@
  "id": "leida-en-KJV-2026-JHN-v1",
  "files": {
   "JHN.1.json": {
-   "sha256": "cbd44bf15f8b555b114a41202275ce2e3ef581b3b34d1b1381e0f4feeb977d6f",
-   "size": 22535
+   "sha256": "fec480284c592a2cfa9ac4d6bca724867f5f7412b948f72f70a4c690806daff7",
+   "size": 22543
   },
   "JHN.1.caf": {
-   "sha256": "0663f665ddc6f3ea67f474b9ccbcd5602cd4183a1f5779b4e969f0f6ebfd1201",
-   "size": 1269387
+   "sha256": "2581a6f9c143b27206497b63d3b7ae73fb86ac2628993ef5f7318e02ec9e4963",
+   "size": 1282137
   },
   "JHN.2.json": {
    "sha256": "1941c0428a7d5575341c71469f754954aefa74e498c7f57c4d3c22716204225c",
@@ -82,12 +82,12 @@
    "size": 956833
   },
   "JHN.11.json": {
-   "sha256": "fa76d2aeec987068ad778ad4831c557d012e77e63e0f5d0a923a9476f26914a0",
-   "size": 25923
+   "sha256": "7d96402d721694a35403096dc3dce1efdc56e30a6614ef85a3ee35521b73b049",
+   "size": 25931
   },
   "JHN.11.caf": {
-   "sha256": "5f748210cf034104e560c6c932164d6fe12e8f72aab9252597c621d79e25dae7",
-   "size": 1486063
+   "sha256": "0d9c9fcb984b18927e8b50d2d4ca9c9d6e97c9d7e405b307a649390e535d87ad",
+   "size": 1496724
   },
   "JHN.12.json": {
    "sha256": "a18bdea0050739ef73b0989dc0366307e01ab0798979d79ed8e9fee9fded418e",

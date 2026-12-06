@@ -2,12 +2,12 @@
  "id": "leida-en-KJV-2026-DAN-v1",
  "files": {
   "DAN.1.json": {
-   "sha256": "1e3bed5b0f2d511c40e22ca03c17198c8fdcd448dc6948b81471b5ab65ed2c43",
+   "sha256": "5c83372537ce04e9090f8d6aa1f87e87f185783e8df03067f13a22efcd3e6831",
    "size": 12836
   },
   "DAN.1.caf": {
-   "sha256": "46f3ccd3f8859338f730c62f899f3a2326b5a06787ec8e21021969e72cb499e3",
-   "size": 771965
+   "sha256": "167045757ccd21f828ac02b49361eae9c4564978fb6ce58c2aeaae9f920bc730",
+   "size": 770269
   },
   "DAN.2.json": {
    "sha256": "6ef3818630bb0a69549b05108a8d5b2e70ac23f62561286b36fc4861d509cbde",
@@ -58,12 +58,12 @@
    "size": 1152994
   },
   "DAN.8.json": {
-   "sha256": "727539c8532fa22c465a87f34b757dfc04c3db225489851fafe644e4f1cefc36",
+   "sha256": "ac463da5dadbde57236673427739e1a0a585f9b877d020ff6a8836d6e051e417",
    "size": 18083
   },
   "DAN.8.caf": {
-   "sha256": "4239fbb4472b4b77b008e6f78bb0e351819b8aaa04a7963b72003a9082cf1462",
-   "size": 1042890
+   "sha256": "483513ce97d92949d428f4a7ec6d453ec558cd12b24128595f4285ccbf6e24b7",
+   "size": 1040652
   },
   "DAN.9.json": {
    "sha256": "b82eeefbc899ce696fb2cd2426a704dee9e004a68e6b6d6c84815297d2a868b0",

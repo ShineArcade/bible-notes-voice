@@ -2,12 +2,12 @@
  "id": "leida-es-RV1909-2026-RUT-v1",
  "files": {
   "RUT.1.json": {
-   "sha256": "dc8dca00385aaf449a1e5300f4bf6fca4b47627f080802b3321caac5dc43b4a7",
+   "sha256": "ff185dbac3df58936e7ec447efb8d68c80e2773d0c868ff286f259e610c5fd23",
    "size": 12567
   },
   "RUT.1.caf": {
-   "sha256": "97f2c476b52bf77a20cf35dc1fced3da948ba9d93e5aff288c280891b3eeca10",
-   "size": 875202
+   "sha256": "e2b2993766da3f2546ee3a6fa05c4039b48bae3937d3fdd5802b11bc4d090c02",
+   "size": 874113
   },
   "RUT.2.json": {
    "sha256": "17aa7fc62d89f371a31b22c93efb1fbad2de19fba87babeb7b9c72785b982770",

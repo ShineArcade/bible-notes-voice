@@ -26,20 +26,20 @@
    "size": 440928
   },
   "ZEC.4.json": {
-   "sha256": "5e84f0c6e8ffecb08512f074f162b47314039bc406ae5b8856be74f8f568bb84",
-   "size": 7038
+   "sha256": "df3e40ab0965703dd3fd2b9ab2946a281e9972a7bf58d07d3ed262075ce1a2dc",
+   "size": 7033
   },
   "ZEC.4.caf": {
-   "sha256": "2902218f6f490bb33274ffeec9c21c9a00078b16f336314304c1d6ed8992200e",
-   "size": 524509
+   "sha256": "16f50e508dcd649cff5b2a55f9608158bf81a6a5ef2f937d8515e05ead4b25df",
+   "size": 518426
   },
   "ZEC.5.json": {
-   "sha256": "383871f87c802c33ca7bfc6f0ecda7705c4cb1e8caa6bbc85853d2f32affb66c",
-   "size": 5966
+   "sha256": "35cf3147b5f0233826c5afc8d8ad1df6b4a4fae4986ef11f6ba663285e8b1db4",
+   "size": 5956
   },
   "ZEC.5.caf": {
-   "sha256": "f7a1eeaced3b93f429b81fb98ce115171271fc53afefb3c1c4f5a31987fba7dc",
-   "size": 419073
+   "sha256": "8fc24c1d7234f8ed2b5ca2b14036f3edf2b2334d2100087ca055fddaa44bd9dd",
+   "size": 412845
   },
   "ZEC.6.json": {
    "sha256": "a82ba2a28dfc4cb6386c30ed56ded550d436885f8413832bf6596564bf05c5ee",

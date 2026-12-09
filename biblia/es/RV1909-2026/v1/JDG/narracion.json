@@ -2,12 +2,12 @@
  "id": "leida-es-RV1909-2026-JDG-v1",
  "files": {
   "JDG.1.json": {
-   "sha256": "89dbbd3d5d6b12bc7fc59ee24d6a04378c9d7c3a9477bdadc67903ac99e6cc1a",
+   "sha256": "aa6ea5e2658a157d42e14e9c9aa5451b9e260400f7c0fcc8f69627e3473d18ac",
    "size": 19786
   },
   "JDG.1.caf": {
-   "sha256": "5f00604cb880d58114e4595d95c2d8c681e11c6feac42228a4e91085c7f968c8",
-   "size": 1405956
+   "sha256": "51843e80007589844a421bfef8776ba14719d1e9638096f677f38b8e80f94ef7",
+   "size": 1403453
   },
   "JDG.2.json": {
    "sha256": "859fd1127cf2a6cb9cc63c82d4a35972916c2a30572c221bd1c19ec95847bbbd",
@@ -130,20 +130,20 @@
    "size": 1576566
   },
   "JDG.17.json": {
-   "sha256": "1b062599b206cd6cba057fc20938141b9b63f056a45b32ac7f8a319884b02d70",
-   "size": 7586
+   "sha256": "fbd0033034296ab6eefba7e846feb3caf73526121ac85267237d453e250be1c3",
+   "size": 7585
   },
   "JDG.17.caf": {
-   "sha256": "c9f597609c0716ef25df8c82bc6cb0338ff537a4da5feb99d7050b99b3a9782b",
-   "size": 523043
+   "sha256": "ae0b47784e72568b294090c110d448fa16e12e7ce3f2b075ff8548a1c28fb5c9",
+   "size": 518144
   },
   "JDG.18.json": {
-   "sha256": "6277745e84b7b811321e220c8ddddf143bd315ed735fce05d2f0ca240bc63812",
+   "sha256": "9d4d3287c6675b7fee137a0a8136425b74e3e07b9a5a7f08f5a867d851d2f1a2",
    "size": 20415
   },
   "JDG.18.caf": {
-   "sha256": "4b1b1627713675162a1d5ecae8d0bb860dbda2fefac5e964396af6ef10e81687",
-   "size": 1465101
+   "sha256": "346e1a53e3d4818f13bb65c769af9dadbcbfa000711434d3070b825c38c67680",
+   "size": 1455957
   },
   "JDG.19.json": {
    "sha256": "6a1b301dab167ef0849b760acc102a3875fca63cc931620e72e224be0a50d6b9",
@@ -154,20 +154,20 @@
    "size": 1473212
   },
   "JDG.20.json": {
-   "sha256": "abe3c5719667d3bbe74393bca1d97e67e9930ea6aaa4246be4b5efcb846c99a0",
+   "sha256": "2b053b3a42c10004c36071a5a00bb868487174f10319e66665cdb7597d96aef9",
    "size": 29342
   },
   "JDG.20.caf": {
-   "sha256": "45cc193dfea25daae022c318e3491c60c7f778ea5b7e9345a888d2d91980265b",
-   "size": 2196785
+   "sha256": "051111bbd803023fd44119d9f0432d15dc7a9eab2a4b2501ad310d961d2e4a53",
+   "size": 2191316
   },
   "JDG.21.json": {
-   "sha256": "7400ff7f07970583e6dee1a3f9c48874fd2519c055c4544bd8ab0c9c9d0269eb",
-   "size": 14901
+   "sha256": "0eda8c6a4192e831abb595ffa4fe7a51428e8b3041fb920175b4c6f5ea47002e",
+   "size": 14898
   },
   "JDG.21.caf": {
-   "sha256": "94a9e25a531570a789df8c203f39ee352ed0f4132016150b6ee9511b4c96cc9c",
-   "size": 1005991
+   "sha256": "f85d99d171a9c1f13c81df5b9acaa06dab45250786a56e001b900bc3c5f11a63",
+   "size": 1003534
   }
  }
 }

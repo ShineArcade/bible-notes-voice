@@ -2,20 +2,20 @@
  "id": "leida-en-KJV-2026-MAT-v1",
  "files": {
   "MAT.1.json": {
-   "sha256": "7359b2c9c10fd7aae20d4ca14ac5f475a099fa00229b18bb909846d0f808bf85",
-   "size": 10832
+   "sha256": "150569048ef3aa995bc59b1921648db419be408d48195aeecab093c636867420",
+   "size": 10843
   },
   "MAT.1.caf": {
-   "sha256": "0c166fe38544a761b61ec1828f36860258a3d9eb0b8abfc737a2f90bec4e2b07",
-   "size": 729673
+   "sha256": "c536d95a210ef674cbd03651c5faafc54512409e55e4de073cb1a6e9b79faa38",
+   "size": 740743
   },
   "MAT.2.json": {
-   "sha256": "84a7a35d9dacc9d5d572407e62539d8bff55ce132aff38e2819c629c63f119cc",
-   "size": 13407
+   "sha256": "1c9edd12c3fc116acdbb69aefb4294bc030dac54dafe4b498a59a96752db2a21",
+   "size": 13412
   },
   "MAT.2.caf": {
-   "sha256": "8052bd7a72c2dff2dc004e64c3f6b9e1eece5881960cc05ded747246f6ede07d",
-   "size": 778469
+   "sha256": "01cc777247d8cbd2b2f02e7f839597137ba697afaca6de32dd3c14dbf0f62a7e",
+   "size": 790277
   },
   "MAT.3.json": {
    "sha256": "70b8b792a7399b8d3467187338c9df5b820944959461510dd74461e4d688e2a2",
@@ -218,12 +218,12 @@
    "size": 1735491
   },
   "MAT.28.json": {
-   "sha256": "c828bf54ee0b5d6387fa9e9470695648d2eb784c0faabbbf74f79fe716ee2baf",
-   "size": 9193
+   "sha256": "d95ce60b4c30edbbd1868aaa5d2824d3b9b190fcecf67adab457c51df519c907",
+   "size": 9215
   },
   "MAT.28.caf": {
-   "sha256": "0d4878612598be3a3d7c612a96d8fe633c1cdf7939d28ceb2f670b7c13db5ff3",
-   "size": 513403
+   "sha256": "6881bedb95dfdd671effb483cb4210c57a98bd65b072fedd5a832607a8bc1c27",
+   "size": 525720
   }
  }
 }

@@ -10,12 +10,12 @@
    "size": 1299587
   },
   "JDG.2.json": {
-   "sha256": "6d308e6aee9fc40b2f02d2930576131d107df8dfa03c1838d7b2949837b545fe",
-   "size": 14900
+   "sha256": "637854735c41400388c3c367cb418dbd23ae7ab25c99cb7eac041247200b4f0f",
+   "size": 14919
   },
   "JDG.2.caf": {
-   "sha256": "2920f2b16053ea9e33c5388bc667b076c61bd6a5f4b1b97bb8e2d1ad3fadbfc7",
-   "size": 829570
+   "sha256": "a37cecc85d983b03c06a14356ca3c4be4365eba35fb26c617ae3fba98b8a7e89",
+   "size": 846675
   },
   "JDG.3.json": {
    "sha256": "41e3c65efeddbe526d6a388e99aae0127d298398efb0ad650f64229cbd3b4fcf",
@@ -42,12 +42,12 @@
    "size": 1059001
   },
   "JDG.6.json": {
-   "sha256": "94200a6cfd9f005ef46b6f314096f2f381fd91654fa19252f6606d322e684cbb",
+   "sha256": "411350d61313f2e74ca4344799c216fbb97682e32a726298ecc0304479cf35bf",
    "size": 27483
   },
   "JDG.6.caf": {
-   "sha256": "c3b96789bd3ade54d258d00b80283be45f844065613f7ed4b236ea4431d76212",
-   "size": 1548440
+   "sha256": "9ef7d172b69e8d29aadd56f91faf0481258736bb8a1294fa518420b0a4afddd7",
+   "size": 1549366
   },
   "JDG.7.json": {
    "sha256": "f78bf6ac461e904c6bdf320624512b133fc112caa6c0e75e711eedc328ef6693",
@@ -98,12 +98,12 @@
    "size": 553174
   },
   "JDG.13.json": {
-   "sha256": "e5a3ef4aa856e356b59e1d48adef3dc83936fc066b410aff5d7325c438bd4170",
-   "size": 16043
+   "sha256": "c86990bbb19ead076819f50c3d163ff1f6e1d1033d676c895e8c21e537f0598c",
+   "size": 16059
   },
   "JDG.13.caf": {
-   "sha256": "0cf63a23d5bdacf0e6339bcf4502337fa589a61b171b430daca3db03ba0fa2c6",
-   "size": 876093
+   "sha256": "17c1f1f4df42d6a78b2531c1d905c5c5d5c263b331471ab8c4daddf9ed5520dc",
+   "size": 903418
   },
   "JDG.14.json": {
    "sha256": "5123dcff4629729eab79ea13089248ef83fc4c2944143e139d60a9f19226cffb",

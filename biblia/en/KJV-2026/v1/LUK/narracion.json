@@ -2,20 +2,20 @@
  "id": "leida-en-KJV-2026-LUK-v1",
  "files": {
   "LUK.1.json": {
-   "sha256": "7db80750e0ac365f4b180b26eff05dac974a5400d012f10b69d8661bc429d1dd",
-   "size": 35717
+   "sha256": "4815c618c058b95e4c1ef0bf3422a1c68ea66f4b288afe3327c49e37e7ae7354",
+   "size": 35728
   },
   "LUK.1.caf": {
-   "sha256": "01a135b55b4a8dd36cd93e8c24843b6785417435ee7204a379b79971bbf480f5",
-   "size": 1939632
+   "sha256": "63615e10e06b03f225e7838cc6ab68eec374cc81c94f6b9310ffbef1085c6698",
+   "size": 1980422
   },
   "LUK.2.json": {
-   "sha256": "9956a46bc839a5342f10dc517c7dc4152d4191d655c206ae16b0ae0b32b423db",
-   "size": 24468
+   "sha256": "1d218d079fd4d572c7bcf59187750b43f4e2e1e7d317f021582be7af5239cfaf",
+   "size": 24485
   },
   "LUK.2.caf": {
-   "sha256": "7e82c880d1b857e4bc0272289707d15d366105bbf01c9847fdca5946094504e0",
-   "size": 1360215
+   "sha256": "37cdbdac77f5cf41e0998069a415e14ca4a30022684489e06b12773a30a3291d",
+   "size": 1380125
   },
   "LUK.3.json": {
    "sha256": "3dd82521b81b195768d12c2d61cf57ac21f500bf24056b7fe5b1201379c4cfba",
@@ -186,12 +186,12 @@
    "size": 1437680
   },
   "LUK.24.json": {
-   "sha256": "e1489b480c2646f75b943edd7e9d43828520da92cc4851c09da7afe8c966d856",
-   "size": 23731
+   "sha256": "b399e5d9314895c2a2c4559d02bf41d2fc9744cccfee120733b946c18499cf48",
+   "size": 23745
   },
   "LUK.24.caf": {
-   "sha256": "88a20de4e3e5027f49eaa9fe6fb3dc5344dd8be2ea00d48002a736da5f02b79b",
-   "size": 1270068
+   "sha256": "46287cd894ab743b41a3d121662d13129a4f5e97ddc2447ee767d94cf3fdad46",
+   "size": 1295476
   }
  }
 }

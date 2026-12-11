@@ -2,12 +2,12 @@
  "id": "leida-en-KJV-2026-2KI-v1",
  "files": {
   "2KI.1.json": {
-   "sha256": "30004de6e0a094c329b4414323228e63a5d1973a5c22ed5f28e3a0d0db786e63",
-   "size": 13843
+   "sha256": "807ef8a36d21294be1fa85ff1ee63c5592403871380b862775e84ceeab7fc8db",
+   "size": 13851
   },
   "2KI.1.caf": {
-   "sha256": "7eab24e53a1e3902c96748bb5db0197ad73064729c299665564e2e903bf9fb13",
-   "size": 793205
+   "sha256": "e0c39597401ce59e01d2e5dbda107f2b88d6afffb1d4269ef1520b6ca3c72c49",
+   "size": 805961
   },
   "2KI.2.json": {
    "sha256": "75e9e727ce9e7f67c85fde041ead066c275407b58a0ee070e2fcf83dbaf93a69",

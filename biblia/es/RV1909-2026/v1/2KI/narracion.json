@@ -2,12 +2,12 @@
  "id": "leida-es-RV1909-2026-2KI-v1",
  "files": {
   "2KI.1.json": {
-   "sha256": "33a8be4f513b885d8eeb592f2f2035f7ca68f12e4dd2d753c902668172d6964a",
-   "size": 12235
+   "sha256": "504196e2c53606370c5bc7f1db0e8c6d45a455681d33f52c2adcf06b4b2a8c8d",
+   "size": 12239
   },
   "2KI.1.caf": {
-   "sha256": "0b5d93fa07a89a7bfba442c8421ef92894d0eaca88fed6567e6ba19bca35f66c",
-   "size": 909191
+   "sha256": "46aa78057a236036d62f85269e09b677d58db7ec244aeac230eb4d7faa65529f",
+   "size": 897763
   },
   "2KI.2.json": {
    "sha256": "887231b069ba9853d99d5733085411dcfb7cba9d74219eab683acbb098bf48fb",

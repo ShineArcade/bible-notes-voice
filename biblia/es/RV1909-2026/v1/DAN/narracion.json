@@ -26,12 +26,12 @@
    "size": 1555814
   },
   "DAN.4.json": {
-   "sha256": "f68c33d1db1b4d72008722e6bed616e640d0bfbb9fd49a280a8f982ad83c3af7",
+   "sha256": "4856396c3c9ea63b51f2cc7193e9b516226e1421787e29e759bdf55bf119e30c",
    "size": 25874
   },
   "DAN.4.caf": {
-   "sha256": "3f996d6738634d63fff345eba32779fc2ccde3c1542761f474b826fa74bd791b",
-   "size": 1632568
+   "sha256": "ef1b26f3a249d26fbada4fb4b87a3cb6c63f42c099eaafb36f97f784bcc77c9e",
+   "size": 1632874
   },
   "DAN.5.json": {
    "sha256": "26db9d37205272f4e6fae1c65813c33d5523c6bf620d12f1e50810177d8bb1bb",
@@ -50,52 +50,52 @@
    "size": 1339738
   },
   "DAN.7.json": {
-   "sha256": "201faebe64bea32a032bbddbffe9bd1e524037af4e2f8ccf8fb42b5dbc509acd",
+   "sha256": "bae5eeb3c0a4d7ef5d1d90c9ee791df428c48f55925ee99ff27f70e8efa4c5ad",
    "size": 19405
   },
   "DAN.7.caf": {
-   "sha256": "3048314cf1c5d3caf96a16c578d5e7a69e00427a4f3351584f51c78392227c06",
-   "size": 1370376
+   "sha256": "0d66f09b92d1894b898bd0af6264d50f386e0de72f604afd0dd34c0301cf4643",
+   "size": 1360668
   },
   "DAN.8.json": {
-   "sha256": "f6b550f094dc40b7a18d1c3985dd4007fbbbaf6ed39cbfabc0c09d1be88f476b",
+   "sha256": "a390d13136cde0c2a90c1a16137ec72ab55d49ad4a32e9eb4f1efecfb82a11a7",
    "size": 16919
   },
   "DAN.8.caf": {
-   "sha256": "694de5759abcbb5f192e3c96ee1f847e08674b1ffe69668a490c7be7120c9db8",
-   "size": 1168660
+   "sha256": "0f0948d1464a8039732f9e14bc07654054a1c65fe88a056158cd759076ca7d17",
+   "size": 1171829
   },
   "DAN.9.json": {
-   "sha256": "9194069338760ca8473a5cf0f0802f3fc2e0b701c707b12491965b4442e08b47",
+   "sha256": "97a9ce6c3f842c4a9cc7bd4bc9c9c08c15f966d03456e6dce37b3fd04aa75fa1",
    "size": 19914
   },
   "DAN.9.caf": {
-   "sha256": "e331ada1b321694a2dab69f4da0b9aea4e8bcdbb1fdf44c449bf878762097d12",
-   "size": 1466591
+   "sha256": "7ee19c6892097319258674037768a64f31d419c06e51bce7889d6377845a6156",
+   "size": 1447275
   },
   "DAN.10.json": {
-   "sha256": "42b4a82641f5b03e16941ce990f20f026da3420a74f9961fb2ded52c135a0241",
+   "sha256": "a297b664ee51bd3bb37ae49ded5b13c6cb44176604f59d4683b62759b3e9f4c1",
    "size": 12689
   },
   "DAN.10.caf": {
-   "sha256": "d0ab7ebd77c3c825efe60410d569c4e65b4c29ed0e7643627393f4826d4fb9d1",
-   "size": 901080
+   "sha256": "5a7c7e85ad6fdc48254574cece903ba5c4491342911b5e672148fe675fa245b2",
+   "size": 901643
   },
   "DAN.11.json": {
-   "sha256": "c9d8a33831b48de7ab8fad389abe28214bb0ebfe3b5844e15a1b1598d2e1528f",
-   "size": 27460
+   "sha256": "18aa0fcf2284acd846976b70ecb96e6e6bb3a226856b6b1f346211b2927d2687",
+   "size": 27474
   },
   "DAN.11.caf": {
-   "sha256": "083cb26ad86a2d5cf75e9c71531a02897a6e17a5caffb5f555be12fee08bb892",
-   "size": 1718598
+   "sha256": "0e5990d8aa278b094c5d3a340d7431b526518ff010f908fb7f136b65e97a9db4",
+   "size": 1725451
   },
   "DAN.12.json": {
-   "sha256": "b9a660144fd4f1af7954f2ad5f85a2774d73fa9fe0a924647cb06e233ecc9c7e",
+   "sha256": "a68287c4183a0acef7407307f1512961cb0c86afaac8671dfcd6d65e9700eded",
    "size": 7430
   },
   "DAN.12.caf": {
-   "sha256": "aa590d3e4350649fdd914585cc1657e43afd5e158c97053d78f579586eb2ca6a",
-   "size": 493716
+   "sha256": "17fdfa79f1fd1c12e980617aac8cdbd808faf0990b8831fdad6aa45c9b669cfd",
+   "size": 487470
   }
  }
 }
